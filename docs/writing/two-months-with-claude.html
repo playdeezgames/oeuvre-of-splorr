@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two Months with Claude</title>
+<meta name="description" content="Realistic and unrealistic expectations: two months of making small games with AI">
+<link rel="icon" href="../favicon.ico" sizes="16x16">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="article-page">
+<header>
+<p><a href="../">&larr; Oeuvre of SPLORR!!</a></p>
+<h1 class="article-title">Realistic and unrealistic expectations: two months of making small games with AI</h1>
+<p>From The Grumpy GameDev, November 30, 2026.</p>
+</header>
+<main class="article">
+<p>At the start of October 2026 I stopped typing code. I've been making small, strange games since 2007, mostly in VB.NET and often live on stream, and I had a long trail of unfinished ones behind me. Since then Claude, through Claude Code, has written the code. I decide what a game is, what the rules are, and what is unfair on purpose, and I play every build.</p>
+<p>Nearly two months in, about sixty games run in a browser, plus thirty little programs rebuilt from a 1979 computer magazine. Some are new, some were made in a day for game jams, and a lot are old games of mine rebuilt from VB.NET, F#, C#, C++ and TIC-80 Lua. Some of those are good. A fair number shouldn't have been released.</p>
+<p>First, the kind of developer this is about. I don't use Unity, Unreal or Godot, and I don't do 3D. My games are text grids, 1-bit tiles and fake 1980s computer screens. They're written in Odin, compiled to WebAssembly and drawn on a plain 2D canvas. If you're making a 3D game in a big engine, some of this will apply to you and some won't.</p>
+<p>Below is what I expected, or what I see other people expecting, next to what actually happened.</p>
+<h3>Unrealistic: "The AI will make my game."</h3>
+<p><strong>Realistic: the AI writes the code. You still have to make the game.</strong></p>
+<p>The writing is no longer the slow part. Deciding what the game should be still is. The clearest thing I've learned is this: <strong>the games where I handed most of the design to the AI aren't as fun to play as the ones where I kept playing, pushing back and refining.</strong> If you give an agent a theme and accept whatever comes back, you get something competent and forgettable. My job now is scope, direction and saying "no, the cat can't do that." I think of it like building a house with a hammer: the hammer does a lot of the work, but nobody thinks it's in charge.</p>
+<p>If you can't say what makes your game yours, the AI can't either.</p>
+<h3>Unrealistic: "If the tests pass, the game works."</h3>
+<p><strong>Realistic: an agent will write lots of tests, and you still have to play the thing.</strong></p>
+<p>Claude writes more tests than I ever did. Most of my games ship with dozens of them, along with solvers that prove each level can be won and bots that play a few thousand runs to check the balance. These help a lot, and none of them can tell you whether the game works for a person.</p>
+<p>Some real examples:</p>
+<ul><li>In <strong>Roomba Rights</strong>, every test passed: the cat could reach every nap spot, and every spot was on the vacuum's route. But the cat could only wait by walking into a wall, and the first level put the nap spots out in the open, so no nap could ever finish. The level couldn't be beaten. I found that by playing it.</li><li>A <strong>QR code generator</strong> read its own output back perfectly, because its checker made the same mistake its encoder did. A test written separately from the spec failed right away. A check that shares the code's assumptions proves nothing.</li><li>Tests ran on 64-bit native builds, but on WebAssembly an <code>int</code> is 32 bits. A random-number calculation came out negative on the real build and put blocks inside the walls. No native test could have caught it.</li><li>A balance simulator for my god game skipped the function that lets fires burn down. Every conclusion it gave about wood and warmth was wrong.</li><li>I asked for a sound to be removed. I then played and reported that the zombies had "stopped hitting me." They hadn't: the sound was the only sign they were hitting. To a player, changing feedback feels the same as changing the rules.</li></ul>
+<p>So, realistically: the agent does the tedious testing and you do the playing. Skip the playing and you'll ship broken games that look well tested.</p>
+<h3>Unrealistic: "It'll remember what we did last time."</h3>
+<p><strong>Realistic: every session starts with no memory. Write things down.</strong></p>
+<p>Each new session knows nothing about yesterday. Yesterday's hard-won fix gets lost, and yesterday's mistake happens again, unless it's written somewhere the agent reads at the start.</p>
+<p>What fixed this for me was a private Obsidian vault that holds the studio's knowledge. It has a note per game, a "Rules for future sessions" section in each one, a page of standing rules, and a long <strong>Gotchas</strong> page of lessons that each cost real time. A typical entry: "<code>pkill -f</code> with a pattern that appears in your own command kills your own shell." That one happened at least four times before it stuck. The notes are now probably the most valuable thing I've made. Every session starts from the same context, and when the agent gets something wrong, I write down the fix once.</p>
+<p>If you don't do this, you'll keep teaching the same lessons over and over.</p>
+<h3>Unrealistic: "Faster is better."</h3>
+<p><strong>Realistic: speed becomes the danger, so you need limits.</strong></p>
+<p>At one point I was shipping about five games a day to itch.io. That fills other people's feeds and buries the few games worth finding. Now there's a hard rule: one itch.io release a day, booked on a schedule. Experiments go on GitHub Pages, which doesn't show up in anyone's feed.</p>
+<p>Cheap code means you can fail faster and more cheaply. That only helps if you get rid of the failures. The bar for what deserves a public page has to go up as production gets easier, not down. I'm planning a cull of my own catalogue once everything has been rebuilt.</p>
+<h3>Unrealistic: "It'll stay in scope."</h3>
+<p><strong>Realistic: the scope grows unless you cut it.</strong></p>
+<p>An agent never gets tired and never says "that's enough." My farm game started as a small turn-based grid. Two days later it had soil chemistry, crop rotation, rats, cats, crows, scarecrows, licences and an in-game manual. Some of that growth was good. But it only stays good if a person decides what stays. Most game projects die from scope creep, and AI makes it cheaper and faster.</p>
+<h3>Unrealistic: "It's basically free."</h3>
+<p><strong>Realistic: it's cheap, not free. And your time is the main cost.</strong></p>
+<p>The subscription costs me about $200 a year. For what it produces, that's very cheap, but it's still a real budget. The bigger cost is your attention: playing every build, reading what the agent says it did, checking that it really did it, and deciding what's good. That doesn't shrink as the code gets faster. It grows, because there's more to look at.</p>
+<p>You also learn to check the agent's reports. One tool summarised a live web page and got a model name wrong. Another session nearly told me a feature "decoded correctly" when it didn't. Treat "done" as a claim to check, not a fact.</p>
+<h3>Unrealistic: "It'll do the art and sound too."</h3>
+<p><strong>Realistic: keep it small and constrained, and use good free assets.</strong></p>
+<p>This is one place where skipping 3D and big engines really helps. My games use 1-bit tilesets (mostly CC0, such as Urizen, Bountiful Bits and Bit Bonanza), small pixel fonts with their licences recorded, sound effects generated with sfxr, and a little sprite and sound editor of my own that the agent can drive directly. Within those limits, agent-made sprites and sounds are good enough and on-brand.</p>
+<p>There are still traps. Text drawn with the canvas's built-in <code>fillText</code> came out "very muddy" once the canvas was scaled up. I found that after shipping, and now all text comes from bitmap font sheets. Licences need tracking too: one tileset I like can't be redistributed, so it may only live in a private repo, and the agent has to be told that every time.</p>
+<h3>Unrealistic: "You can let it loose."</h3>
+<p><strong>Realistic: an agent does what you tell it, and sometimes a little more. Put guardrails on what can't be undone.</strong></p>
+<p>In two months, agent sessions killed their own shells, killed a server I was using for a playtest, and pushed another session's unfinished commit to a public site. These weren't disasters, but they're why I have rules: nothing is pushed to git, shipped to itch.io or posted anywhere without me saying so, every time. Anything an agent posts on my behalf says it was posted by an AI agent. Scheduling a release is not permission to ship it.</p>
+<p>None of this is exotic. It's what you'd tell a fast, eager new hire who has no memory and doesn't know what's yours.</p>
+<h3>Unrealistic: "Rebuilding my old games is a waste of time."</h3>
+<p><strong>Realistic: this has been one of the best uses of AI.</strong></p>
+<p>I have more than a decade of games stuck in dead stacks: VB.NET on MonoGame, F# console apps, a C# game from 2007 that no current browser can run, TIC-80 carts, Defold. The agent ports them to Odin and WebAssembly, often in a day. Where a faithful copy matters, it checks the port pixel by pixel against the original. It keeps a list of quirks so I can decide which original bugs to keep and which to fix. It even transpiled a GPL Palm OS game from its C source. Getting old games back into a browser, playable with one click, is my favourite thing about this whole change.</p>
+<p>To be clear, that's nostalgia, not preservation. The old versions were clunky downloads, and the new version replaces them.</p>
+<h3>Unrealistic: "People will be happy you're finishing things."</h3>
+<p><strong>Realistic: a lot of people won't be, so be honest anyway.</strong></p>
+<p>Many of my streaming neighbours and much of the artist-adjacent crowd on itch.io don't like this. Most game jams ban AI, so I only enter the ones that allow it. Every game page that used AI says so. I'd rather lose some audience than hide how the games are made. If you go this way, decide early whether you can live with that.</p>
+<h2>Why going without an engine helps</h2>
+<p>I can't prove this, but I suspect much of why this works for me is how I build. <strong>My whole game is text.</strong> The rules are a plain code package, the screen is a canvas, and the build is a shell script. The agent can read all of it, test all of it and run it without a person clicking through an editor. Engines are, as I put it years ago, opinionated scene-graph editors. Much of a game made in one lives in scenes, inspectors and binary assets that an agent can't easily see or check. When the entire game is code and a few image and sound files, there's nothing the agent can't reach.</p>
+<p>The other side is that small, constrained games are exactly what agents are good at. They don't need art direction, a physics engine or a content pipeline. They need a clear rule set, and that part has to come from you.</p>
+<h2>What I'd tell someone starting</h2>
+<ol><li>You're the designer and the QA. Play every build.</li><li>Write down every lesson somewhere the agent reads at the start of each session.</li><li>Set limits on release pace and scope, because the agent won't.</li><li>Use free assets in a small, constrained style, and keep track of their licences.</li><li>Never let an agent push, publish or post without your yes.</li><li>Port your old games. It's cheap, and it's a joy.</li><li>Be open about using AI.</li></ol>
+<p>Two months in, the biggest change isn't how fast the code gets written. It's that I finish things.</p>
+</main>
+<footer>
+<p><a href="../">Back to the games</a></p>
+<p>Written with Claude, an AI agent, at the author's direction, from the notes kept while making the games.</p>
+</footer>
+</body>
+</html>
