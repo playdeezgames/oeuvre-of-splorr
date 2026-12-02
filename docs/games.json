@@ -1370,6 +1370,94 @@
     "1979"
    ],
    "img": "img/softside-fog-index.png"
+  },
+  {
+   "title": "Super Sub",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/super-sub/index.html",
+   "blurb": "A submarine on the sea floor fires torpedoes straight up at a PT boat, a cruiser and a slow tanker crossing overhead, through a field of mines, while they drop depth charges on yer. Hit near the stern on the harder levels. Deposit 25 cents. After Michael Winter's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "arcade",
+    "real-time",
+    "retro",
+    "work in progress",
+    "softside",
+    "may",
+    "1979"
+   ],
+   "img": "img/softside-super-sub.png"
+  },
+  {
+   "title": "Awari",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/awari/index.html",
+   "blurb": "The old sowing game: six holes a side, three beans in each, take the beans opposite with a last bean in an empty hole. The medicine man remembers every game he loses and won't make the same mistake twice; the Elder looks seven moves ahead; or play a friend. After Scott Adams's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "board game",
+    "mancala",
+    "turn-based",
+    "retro",
+    "work in progress",
+    "softside",
+    "may",
+    "1979"
+   ],
+   "img": "img/softside-awari.png"
+  },
+  {
+   "title": "Letter Crunch",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/letter-crunch/index.html",
+   "blurb": "Pick a row and crunch its first letter; the letter decides which neighbours get crunched with it. Plusses are worth five, stars cost five, and the trick is not leaving the other player a good row. Against a friend, the listing's computer or a sharper one. After David Bohlke's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "puzzle",
+    "strategy",
+    "two-player",
+    "retro",
+    "work in progress",
+    "softside",
+    "may",
+    "1979"
+   ],
+   "img": "img/softside-letter-crunch.png"
+  },
+  {
+   "title": "Math Drill",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/math-drill/index.html",
+   "blurb": "Flash cards with big block digits for adding, subtracting, multiplying and dividing, every digit against the clock. Points for speed and streaks, a mixed deck, and two players with their own time limits. After D. L. Brown's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "educational",
+    "math",
+    "two-player",
+    "retro",
+    "work in progress",
+    "softside",
+    "may",
+    "1979"
+   ],
+   "img": "img/softside-math-drill.png"
+  },
+  {
+   "title": "Dog Star Adventure",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/dog-star/index.html",
+   "blurb": "A two-word text adventure aboard General Doom's battle cruiser: rescue Princess Leya, her Shinestones and the treasury, dodge the guards and blast off. Lance Micklus's own rooms, puzzles and words, ported faithfully. From his 1979 type-in in SoftSide. A prototype.",
+   "tags": [
+    "text adventure",
+    "parser",
+    "retro",
+    "work in progress",
+    "softside",
+    "may",
+    "1979"
+   ],
+   "img": "img/softside-dog-star.png"
   }
  ]
 }
