@@ -1372,6 +1372,41 @@
    "img": "img/softside-fog-index.png"
   },
   {
+   "title": "Safari",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/safari/index.html",
+   "blurb": "Outfit a party of scouts, cameramen and bearers and go looking for animals to photograph on a map yer never shown: keep track yerself or buy a map with a scout's life. Disasters, hunger, and points for every picture, the farther from camp the better. Play alone, with friends or against computer Bwanas. After David J. Bohlke's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "strategy",
+    "exploration",
+    "turn-based",
+    "retro",
+    "work in progress",
+    "softside",
+    "april",
+    "1979"
+   ],
+   "img": "img/softside-safari.png"
+  },
+  {
+   "title": "Rabbits and Foxes",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/rabbits-and-foxes/index.html",
+   "blurb": "A toy, not a metaphor: rabbits breed, foxes eat them, and the numbers swing wider and wider in a meadow of dots and a chart over time. Pick the starting numbers, change the speed, and let loose more rabbits or foxes mid-run. After Russell Starkey's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "toy",
+    "simulation",
+    "retro",
+    "work in progress",
+    "softside",
+    "april",
+    "1979"
+   ],
+   "img": "img/softside-rabbits-and-foxes.png"
+  },
+  {
    "title": "Super Sub",
    "year": 2026,
    "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
