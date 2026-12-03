@@ -1493,6 +1493,77 @@
     "1979"
    ],
    "img": "img/softside-dog-star.png"
+  },
+  {
+   "title": "Atlantic Balloon Crossing",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/balloon-crossing/index.html",
+   "blurb": "Fly the Double Eagle II's 1978 route from Maine to Paris: drop ballast to rise, valve gas to sink, and find the wind that runs yer way, while night cools the helium and a radio answers one time in five. Up to three balloons, any of them flown by the computer. After Dean Powell's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "simulation",
+    "real-time",
+    "retro",
+    "work in progress",
+    "softside",
+    "june",
+    "1979"
+   ],
+   "img": "img/softside-balloon-crossing.png"
+  },
+  {
+   "title": "Entrapment",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/entrapment/index.html",
+   "blurb": "Two lines grow across one screen; box the other in before yer hit anything lit, yer own line included. Two at one keyboard, or against Rookie or Ace. After Robert C. Hall, III's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "arcade",
+    "real-time",
+    "two-player",
+    "retro",
+    "work in progress",
+    "softside",
+    "june",
+    "1979"
+   ],
+   "img": "img/softside-entrapment.png"
+  },
+  {
+   "title": "Nim",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/nim/index.html",
+   "blurb": "Take as many coins as yer like from one pile a turn; whoever takes the last coin wins, or loses if yer play it misere. Babbage never misses a winning move, his apprentice Pilfer only sees it half the time, or play a friend. After James Garon's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "strategy",
+    "turn-based",
+    "two-player",
+    "retro",
+    "work in progress",
+    "softside",
+    "june",
+    "1979"
+   ],
+   "img": "img/softside-nim.png"
+  },
+  {
+   "title": "German Word Quiz",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/german-word-quiz/index.html",
+   "blurb": "126 English and German words in five tests, from a simple drill to fill in the blank. Points for streaks, the words yer miss come back, and umlauts can be typed as AE, OE and UE. After Computer Graphics' 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "educational",
+    "quiz",
+    "turn-based",
+    "retro",
+    "work in progress",
+    "softside",
+    "june",
+    "1979"
+   ],
+   "img": "img/softside-german-word-quiz.png"
   }
  ]
 }
