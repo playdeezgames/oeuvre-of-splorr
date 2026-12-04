@@ -228,6 +228,20 @@
    "img": "img/solitary-ancient-ruins-of-splorr.png"
   },
   {
+   "title": "Gift of SPLORR!!",
+   "year": 2022,
+   "itch": "https://thegrumpygamedev.itch.io/tggd-jgce",
+   "play": "https://playdeezgames.github.io/gift-of-splorr/",
+   "blurb": "It is Gift Day, and you've forgotten to get yer love interest a gift. Find one in the dungeons under the town, past very same-y gift-themed monsters, with three health and whatever christmas cookies they drop. Made as a VB.NET terminal game for Jame Gam Christmas Edition 2022, rebuilt in Odin for the browser.",
+   "tags": [
+    "menu",
+    "turn-based",
+    "jam",
+    "christmas"
+   ],
+   "img": "img/gift-of-splorr.png"
+  },
+  {
    "title": "Feretory of SPLORR!!",
    "year": 2026,
    "itch": "https://thegrumpygamedev.itch.io/feretory-of-splorr",
