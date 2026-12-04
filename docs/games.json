@@ -1578,6 +1578,96 @@
     "1979"
    ],
    "img": "img/softside-german-word-quiz.png"
+  },
+  {
+   "title": "All Star Baseball",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/all-star-baseball/index.html",
+   "blurb": "Nine innings on a TRS-80 diamond. The pitcher picks a fastball, change-up or sinker, the batter times the swing, and when it's hit yer fielder runs across the screen to make the catch. Bunts, steals, double plays and a box score, for two players or against a computer manager. After David Bohlke's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "sports",
+    "real time",
+    "two player",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "july",
+    "1979"
+   ],
+   "img": "img/softside-all-star-baseball.png"
+  },
+  {
+   "title": "Five Alike",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/five-alike/index.html",
+   "blurb": "The five-dice game: three rolls a turn, keep what ye like, and fill all thirteen boxes of the card, with the upper bonus and fifty more for every extra five alike. Up to nine players, any of them the computer. After Al Lowe's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "dice",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "july",
+    "1979"
+   ],
+   "img": "img/softside-five-alike.png"
+  },
+  {
+   "title": "Tank",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/tank/index.html",
+   "blurb": "Two clumsy tanks, three keys each: turn left, turn right, drive. A number turns up somewhere on the field and whoever runs over it first scores it; most points when the hundred seconds run out. Against a friend or a computer driver. After James Garon's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "arcade",
+    "real time",
+    "two player",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "july",
+    "1979"
+   ],
+   "img": "img/softside-tank.png"
+  },
+  {
+   "title": "Collision",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/collision/index.html",
+   "blurb": "Steer down a scrolling, curving road, passing the oncoming cars without hitting them or the rails. Five runs each for up to five players, scored on time survived and cars passed, with a best run for every speed, traffic and road. After David Bohlke's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "arcade",
+    "real time",
+    "reaction",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "july",
+    "1979"
+   ],
+   "img": "img/softside-collision.png"
+  },
+  {
+   "title": "Seafarers of SPLORR!!",
+   "year": 2020,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/seafarers-of-splorr/",
+   "blurb": "Sail among forty islands: set yer heading and sails, chart the sea, buy low and sell high, carry deliveries, fight pirates and dive on wrecks, then retire when yer years run out, scored on everything ye own. A 2020 F# console game rebuilt in Odin for the browser. A work in progress.",
+   "tags": [
+    "trading",
+    "simulation",
+    "turn-based",
+    "menu",
+    "work in progress"
+   ],
+   "img": "img/seafarers-of-splorr.png"
   }
  ]
 }
