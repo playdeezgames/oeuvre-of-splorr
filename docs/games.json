@@ -214,6 +214,20 @@
    "img": "img/murder-hobo.png"
   },
   {
+   "title": "Solitary Ancient Ruins of SPLORR!!",
+   "year": 2024,
+   "itch": "https://thegrumpygamedev.itch.io/solitary-ancient-ruins-of-splorr",
+   "play": "https://playdeezgames.github.io/solitary-ancient-ruins-of-splorr/",
+   "blurb": "Content warning: the theme is mental health and trauma, and the enemies are painful memories. A first-person crawl through a seven-by-seven ruin where each room holds a memory to face on a five-by-five board: pick a row, the memory picks a column, and either its triggers go down or yer sanity does. Made in VB.NET for Dungeon Crawler Jam 2024, rebuilt in Odin for the browser.",
+   "tags": [
+    "dungeon crawler",
+    "first-person",
+    "turn-based",
+    "jam"
+   ],
+   "img": "img/solitary-ancient-ruins-of-splorr.png"
+  },
+  {
    "title": "Feretory of SPLORR!!",
    "year": 2026,
    "itch": "https://thegrumpygamedev.itch.io/feretory-of-splorr",
