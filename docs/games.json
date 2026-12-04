@@ -1682,6 +1682,81 @@
     "work in progress"
    ],
    "img": "img/seafarers-of-splorr.png"
+  },
+  {
+   "title": "Treasure Dungeon",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/treasure-dungeon/index.html",
+   "blurb": "Seventy-five sections of dungeon seen from above, one at a time. Listen at doors, search the walls for secret ones, mind the traps that look like walls, and run from or fight thirteen monsters for their treasure, the Minotaur among them. A map of where ye've been. After David E. White's 1979 type-in \"Treasure Dungeon 2\" from SoftSide. A prototype.",
+   "tags": [
+    "dungeon crawler",
+    "turn-based",
+    "adventure",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "september",
+    "1979"
+   ],
+   "img": "img/softside-treasure-dungeon.png"
+  },
+  {
+   "title": "Hangman",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/hangman/index.html",
+   "blurb": "Guess the word a letter at a time before seven misses or 120 seconds hang ye. Solitary, with the listing's phrases and more, or two players taking turns to set one. After Russell Starkey's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "word game",
+    "puzzle",
+    "two player",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "september",
+    "1979"
+   ],
+   "img": "img/softside-hangman.png"
+  },
+  {
+   "title": "Pyramids",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/pyramids/index.html",
+   "blurb": "The fifteen-peg triangle from the restaurant table, drawn as pyramids. Jump one over another until no jumps are left and try to leave just one. Undo, hints, and yer best from every starting hole. After Lewis E. Garrison's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "puzzle",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "september",
+    "1979"
+   ],
+   "img": "img/softside-pyramids.png"
+  },
+  {
+   "title": "Engineer",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/engineer/index.html",
+   "blurb": "Build a trestle bridge across a canyon a beam a day, while a pesky inspector wanders the work and no beam may start above his feet. Up to four players; fewest days wins. After David Bohlke's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "puzzle",
+    "turn-based",
+    "building",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "september",
+    "1979"
+   ],
+   "img": "img/softside-engineer.png"
   }
  ]
 }
