@@ -3,6 +3,19 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Welcome Gift of SPLORR!!",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/welcome-gift-of-splorr/",
+   "blurb": "A friendly alien crash-lands in a small town with a basket of fruit, and the town runs. Turn-based: hand fruit to anyone calm enough to take it, hide by the hedges, set fruit down as bait, and be patient before the basket spoils. We come in peace. Probably. The Honest AI Jam entry, in progress.",
+   "tags": [
+    "turn-based",
+    "jam",
+    "stealth"
+   ],
+   "img": "img/welcome-gift-of-splorr.png"
+  },
+  {
    "title": "Farmhands of SPLORR!!",
    "year": 2026,
    "itch": null,
