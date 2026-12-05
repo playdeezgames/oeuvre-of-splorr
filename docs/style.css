@@ -36,3 +36,66 @@ a{color:var(--acc)}
 .article li{margin:.35rem 0}
 .article code{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:0 4px;font-size:.9em;overflow-wrap:anywhere}
 .article strong{color:var(--fg)}
+/* Theme picker (theme.js) */
+header{position:relative}
+.theme-pick{float:right;margin-top:1rem;color:var(--mute);font-size:.9rem}
+.theme-pick select{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:2px 6px;font:inherit}
+
+/* Theme: Classifieds. Plain white page, Times, blue underlined links, no frills. */
+[data-theme=classifieds]{--bg:#fff;--fg:#000;--mute:#555;--card:#fff;--line:#ccc;--acc:#00c;color-scheme:light}
+[data-theme=classifieds] body{font:14px/1.4 Times,"Times New Roman",serif}
+[data-theme=classifieds] h1{font:bold 1.6rem Times,"Times New Roman",serif;color:#800080}
+[data-theme=classifieds] a{color:#00c;text-decoration:underline}
+[data-theme=classifieds] a:visited{color:#551a8b}
+[data-theme=classifieds] header{border-bottom:1px solid #ccc}
+[data-theme=classifieds] .grid{gap:6px 14px}
+[data-theme=classifieds] .grid li{border:0;border-bottom:1px solid #ddd;border-radius:0;padding:6px 0}
+[data-theme=classifieds] .grid h2{font-size:1rem;font-weight:normal;color:#00c;text-decoration:underline}
+[data-theme=classifieds] .pic{margin:0 0 6px;border-radius:0;border:1px solid #ccc}
+[data-theme=classifieds] .year{color:#888}
+[data-theme=classifieds] .year::before{content:"posted "}
+[data-theme=classifieds] .btns a,[data-theme=classifieds] .btns a.play{border:0;border-radius:0;padding:0;background:none;color:#00c}
+[data-theme=classifieds] .btns a::before{content:"["}
+[data-theme=classifieds] .btns a::after{content:"]"}
+[data-theme=classifieds] .btns .hide,[data-theme=classifieds] .controls button{border-radius:0;font:inherit}
+[data-theme=classifieds] .chips button,[data-theme=classifieds] .tags button{border:0;border-radius:0;padding:0 4px;color:#00c;text-decoration:underline;font-size:.85rem}
+[data-theme=classifieds] .chips button[aria-pressed=true]{background:#00c;color:#fff;text-decoration:none}
+[data-theme=classifieds] .controls{background:#eee;border:1px solid #ccc;padding:6px 8px;color:#000}
+[data-theme=classifieds] .controls input,[data-theme=classifieds] .controls select,[data-theme=classifieds] .theme-pick select{border-radius:0;border-color:#999;background:#fff;color:#000}
+[data-theme=classifieds] .star{color:#c90}
+[data-theme=classifieds] footer{font-size:.85rem;border-top:1px solid #ccc}
+[data-theme=classifieds] .article code{border-radius:0}
+
+/* Theme: Aggressively pink. */
+[data-theme=pink]{--bg:#ff1aa3;--fg:#4a0036;--mute:#8a0063;--card:#ffd6f2;--line:#ff00b4;--acc:#ff00cc;color-scheme:light}
+[data-theme=pink] body{background:repeating-linear-gradient(45deg,#ff1aa3 0 28px,#ff4dc4 28px 56px);font-weight:600}
+[data-theme=pink] header,[data-theme=pink] footer{color:#fff}
+[data-theme=pink] header p,[data-theme=pink] footer{color:#fff;text-shadow:2px 2px 0 #b00078}
+[data-theme=pink] header a,[data-theme=pink] footer a{color:#fff200}
+[data-theme=pink] h1{color:#fff;font-size:2.6rem;font-weight:900;letter-spacing:.02em;text-transform:uppercase;text-shadow:3px 3px 0 #ff00ff,6px 6px 0 #a0006e}
+[data-theme=pink] .grid li{border:4px solid #ff00b4;border-radius:18px;box-shadow:6px 6px 0 #a0006e}
+[data-theme=pink] .grid li:hover{transform:rotate(-1deg) scale(1.02);box-shadow:8px 8px 0 #ff00ff}
+[data-theme=pink] .grid h2{color:#d4008f;font-weight:900}
+[data-theme=pink] .pic{border-radius:14px 14px 0 0;border-bottom:4px solid #ff00b4;background:#ff00b4}
+[data-theme=pink] a{color:#d4008f}
+[data-theme=pink] .btns a{border:3px solid #ff00cc;border-radius:999px;font-weight:900}
+[data-theme=pink] .btns a.play{background:#ff00cc;color:#fff}
+[data-theme=pink] .btns .hide{border:3px solid #ff7ad9;border-radius:999px;color:#b00078}
+[data-theme=pink] .controls{background:#ffd6f2;border:4px solid #ff00b4;border-radius:18px;padding:8px 12px;color:#4a0036;box-shadow:6px 6px 0 #a0006e}
+[data-theme=pink] .controls input,[data-theme=pink] .controls select,[data-theme=pink] .controls button{background:#fff;border:3px solid #ff00cc;color:#4a0036;font-weight:700}
+[data-theme=pink] .theme-pick{color:#fff;text-shadow:2px 2px 0 #b00078}
+[data-theme=pink] .theme-pick select{background:#fff;border:3px solid #ff00ff;color:#4a0036;font-weight:700}
+[data-theme=pink] .chips button{background:#ffd6f2;color:#b00078;border:3px solid #ff00cc;font-weight:800}
+[data-theme=pink] .chips button[aria-pressed=true]{background:#ff00ff;color:#fff;border-color:#fff}
+[data-theme=pink] .tags button{color:#b00078;border:2px solid #ff7ad9;font-weight:700}
+[data-theme=pink] .star{color:#ff00cc}
+[data-theme=pink] .article-page main{background:#ffd6f2;border:4px solid #ff00b4;border-radius:18px;box-shadow:6px 6px 0 #a0006e}
+[data-theme=pink] .article strong{color:#d4008f}
+[data-theme=classifieds] .grid{display:block}
+[data-theme=classifieds] .grid li{display:grid;grid-template-columns:96px 1fr;column-gap:12px;align-items:start}
+[data-theme=classifieds] .grid li>*{grid-column:2}
+[data-theme=classifieds] .grid li>.pic{grid-column:1;grid-row:1/span 6;margin:0}
+[data-theme=classifieds] .grid h2{justify-content:flex-start}
+[data-theme=classifieds] .blurb{margin:.15rem 0 0}
+[data-theme=classifieds] .tags,[data-theme=classifieds] .btns{margin-top:.2rem}
+[data-theme=classifieds] .pic.noimg{font-size:.7rem;padding:4px}
