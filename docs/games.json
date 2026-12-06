@@ -3,6 +3,23 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Shirley Among the Stars",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/shirley-among-the-stars/",
+   "blurb": "An alien exchange officer on a 1970s space hauler only knows one word for humans: Shirley. The crew work only for someone who uses their real name, and the only way to learn one is to call them Shirley and be corrected, which goes in the complaint log. Get the jobs done, report to Sugar Pimp Dorsey by its full name, and survive the purge. First playable.",
+   "tags": [
+    "real time",
+    "comedy",
+    "memory",
+    "space",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/shirley-among-the-stars.png"
+  },
+  {
    "title": "Welcome Gift of SPLORR!!",
    "year": 2026,
    "itch": null,
