@@ -560,6 +560,19 @@
    "img": "img/chores-of-splorr.png"
   },
   {
+   "title": "Yacht",
+   "year": 2020,
+   "itch": "https://thegrumpygamedev.itch.io/yacht",
+   "play": "https://playdeezgames.github.io/yacht/",
+   "blurb": "The dice game Yacht on green felt: five dice, up to three rolls a round, then pick a scoring category. Thirteen rounds, one final score. Made in Defold in 2020, ported to Odin for the browser in 2026.",
+   "tags": [
+    "dice",
+    "turn-based",
+    "solitaire"
+   ],
+   "img": "img/yacht.png"
+  },
+  {
    "title": "Ichthyophiles of SPLORR!!",
    "year": 2026,
    "itch": null,
