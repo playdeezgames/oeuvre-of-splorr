@@ -22,9 +22,9 @@
   {
    "title": "Welcome Gift of SPLORR!!",
    "year": 2026,
-   "itch": null,
+   "itch": "https://thegrumpygamedev.itch.io/welcome-gift-of-splorr",
    "play": "https://playdeezgames.github.io/welcome-gift-of-splorr/",
-   "blurb": "A friendly alien crash-lands in a small town with a basket of fruit, and the town runs. Turn-based: hand fruit to anyone calm enough to take it, hide by the hedges, set fruit down as bait, and be patient before the basket spoils. We come in peace. Probably. The Honest AI Jam entry, in progress.",
+   "blurb": "A friendly alien crash-lands in a small town with a basket of fruit, and the town runs. Turn-based: hand fruit to anyone calm enough to take it, hide by the hedges, set fruit down as bait. Scare everyone, or let the basket spoil, and the town fetches pitchforks and torches. We come in peace. Probably. The Honest AI Jam entry.",
    "tags": [
     "turn-based",
     "jam",
