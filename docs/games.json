@@ -1714,7 +1714,7 @@
   {
    "title": "Seafarers of SPLORR!!",
    "year": 2020,
-   "itch": null,
+   "itch": "https://thegrumpygamedev.itch.io/seafarers-of-splorr",
    "play": "https://playdeezgames.github.io/seafarers-of-splorr/",
    "blurb": "Sail among forty islands: set yer heading and sails, chart the sea, buy low and sell high, carry deliveries, fight pirates and dive on wrecks, then retire when yer years run out, scored on everything ye own. A 2020 F# console game rebuilt in Odin for the browser. A work in progress.",
    "tags": [
