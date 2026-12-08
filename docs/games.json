@@ -3,6 +3,21 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Boxes in Boxes",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/boxes-in-boxes/",
+   "blurb": "Put the box in the box. Close the flaps. Tape it. The box you just taped goes into the next box, which is a little bigger. A shift is nine to five, the quota is 80, and the shift report notes whether you met it. Tomorrow is the same. A boring, repetitive task, on purpose. First playable.",
+   "tags": [
+    "real time",
+    "boring",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/boxes-in-boxes.png"
+  },
+  {
    "title": "Shirley Among the Stars",
    "year": 2026,
    "itch": null,
