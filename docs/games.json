@@ -3,6 +3,21 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Load the Truck",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/load-the-truck/",
+   "blurb": "A warehouse, a pile of boxes, an empty truck. Walk the floor in wireframe 3D, facing only north, south, east or west, and carry every box into the truck until it is completely full. Boxes block the way, so load it back to front. Then close the doors. First playable.",
+   "tags": [
+    "first-person",
+    "puzzle",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/load-the-truck.png"
+  },
+  {
    "title": "Boxes in Boxes",
    "year": 2026,
    "itch": null,
