@@ -3,6 +3,23 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Drive the Truck",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/drive-the-truck/",
+   "blurb": "The boxes are loaded. Now drive them 400 miles down an empty highway in wireframe 3D, in real time, about six hours at the governed 65. Set the cruise speed, change lanes if you like, watch the mile markers go by. The truck stops itself at the dock. Your progress is saved. Boring, on purpose. First playable.",
+   "tags": [
+    "first-person",
+    "driving",
+    "real time",
+    "boring",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/drive-the-truck.png"
+  },
+  {
    "title": "Load the Truck",
    "year": 2026,
    "itch": null,
