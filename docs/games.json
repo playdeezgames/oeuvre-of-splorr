@@ -35,6 +35,22 @@
    "img": "img/load-the-truck.png"
   },
   {
+   "title": "Copy the Tapes",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/copy-the-tapes/",
+   "blurb": "Put the master in one deck and a blank in the other. Rewind the master. Press COPY and wait, or fold a sleeve while it runs. Rewind the copy. Sleeve it, fold a little box, fill it with sixteen, close the flaps, tape it, and put it on the belt to Boxes in Boxes. Then again. In Load the Truck's wireframe look. First playable.",
+   "tags": [
+    "first-person",
+    "real time",
+    "boring",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/copy-the-tapes.png"
+  },
+  {
    "title": "Boxes in Boxes",
    "year": 2026,
    "itch": null,
