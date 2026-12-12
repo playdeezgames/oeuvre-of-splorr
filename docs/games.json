@@ -3,6 +3,21 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Pair the Tiles",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/pair-the-tiles/",
+   "blurb": "Mahjong-style tile solitaire in the box games' wireframe look, seen nearly from above so the piles show their depth. Pick two matching free tiles to clear them; a tile is free with nothing on top and its left or right side open. Every deal can be cleared. Hints, undo, and a shuffle when you are stuck. Tile faces from game-icons.net. First playable.",
+   "tags": [
+    "puzzle",
+    "turn-based",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/pair-the-tiles.png"
+  },
+  {
    "title": "Drive the Truck",
    "year": 2026,
    "itch": null,
