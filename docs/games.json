@@ -3,6 +3,21 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Poips!",
+   "year": 2020,
+   "itch": "https://thegrumpygamedev.itch.io/poips",
+   "play": "https://playdeezgames.github.io/poips/",
+   "blurb": "A pipe puzzle: every tile holds a piece of pipe, turned the wrong way. Turn them left and right, lock the ones you are sure of, and light every tile from the source. Three board sizes, from 8 by 6 to 16 by 12. Made in Defold in 2020, remade in Odin for the browser in 2026 in the wireframe look of Pair the Tiles. First playable.",
+   "tags": [
+    "puzzle",
+    "turn-based",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/poips.png"
+  },
+  {
    "title": "Pair the Tiles",
    "year": 2026,
    "itch": null,
