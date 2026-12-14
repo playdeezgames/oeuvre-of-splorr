@@ -3,6 +3,23 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Starve!!",
+   "year": 2023,
+   "itch": "https://thegrumpygamedev.itch.io/starve",
+   "play": "https://playdeezgames.github.io/starve/",
+   "blurb": "Yer a dude in a field of 500 sneks, with no food and no weapons. Forage fiber and moss, take sticks from the trees, craft an axe or a shield, and eat snek before hunger gets you. Made in VB.NET for Retrograde Jam 4 in 2023, ported to Odin for the browser in 2026.",
+   "tags": [
+    "roguelike",
+    "survival",
+    "crafting",
+    "turn-based",
+    "touch friendly",
+    "gamepad",
+    "jam"
+   ],
+   "img": "img/starve.png"
+  },
+  {
    "title": "Poips!",
    "year": 2020,
    "itch": "https://thegrumpygamedev.itch.io/poips",
