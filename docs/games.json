@@ -3,6 +3,22 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "The Table of Un (aka: Un's Table)",
+   "year": 2022,
+   "itch": "https://thegrumpygamedev.itch.io/the-table-of-un-aka-uns-table",
+   "play": "https://playdeezgames.github.io/TheTableOfUn/",
+   "blurb": "Teleported to an alien world, you must find the Table of Un, shim its short leg, finish the spellbook, light four candles and open a portal home, while saurian swinoids wander and Gorignak comes for you. A text-mode roguelike made in VB.NET for the Roguelike jam in 2022, ported to Odin for the browser in 2026.",
+   "tags": [
+    "roguelike",
+    "crafting",
+    "turn-based",
+    "text",
+    "touch friendly",
+    "jam"
+   ],
+   "img": "img/the-table-of-un.png"
+  },
+  {
    "title": "Starve!!",
    "year": 2023,
    "itch": "https://thegrumpygamedev.itch.io/starve",
