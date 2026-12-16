@@ -3,6 +3,22 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Robots of SPLORR!!",
+   "year": 2021,
+   "itch": "https://thegrumpygamedev.itch.io/robots-of-splorr",
+   "play": "https://playdeezgames.github.io/robots-of-splorr/",
+   "blurb": "You tend pigs with four robots, moved one at a time in turn: bump a grain sack for feed, feed the pigs until they poop, haul the turds to the trash bin, and keep yer robots charged. The pigs will eventually starve to death. Made in C++ for Alakajam 13 in 2021, ported to Odin for the browser in 2026.",
+   "tags": [
+    "simulation",
+    "farming",
+    "turn-based",
+    "touch friendly",
+    "alakajam",
+    "jam"
+   ],
+   "img": "img/robots-of-splorr.png"
+  },
+  {
    "title": "The Table of Un (aka: Un's Table)",
    "year": 2022,
    "itch": "https://thegrumpygamedev.itch.io/the-table-of-un-aka-uns-table",
