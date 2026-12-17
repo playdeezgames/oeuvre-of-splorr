@@ -3,6 +3,21 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Dance Princess Gwendolyn",
+   "year": 2022,
+   "itch": "https://thegrumpygamedev.itch.io/dance-princess-gwendolyn",
+   "play": "https://playdeezgames.github.io/dance-princess-gwendolyn/",
+   "blurb": "In a world that knows nothing of violence, every dispute is settled with a dance off. You are Dance Princess Gwendolyn: dance against rivals of six styles, beat their champions, train, accessorize, pack Snax, and take the Dance Queen's Diamond Tiara. A text game made in VB.NET for The Pacifist Jam in 2022, ported to Odin for the browser in 2026.",
+   "tags": [
+    "rpg",
+    "text",
+    "turn-based",
+    "touch friendly",
+    "jam"
+   ],
+   "img": "img/dance-princess-gwendolyn.png"
+  },
+  {
    "title": "Robots of SPLORR!!",
    "year": 2021,
    "itch": "https://thegrumpygamedev.itch.io/robots-of-splorr",
