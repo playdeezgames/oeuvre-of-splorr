@@ -3,6 +3,22 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Stacked Librarian of SPLORR!!",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/stacked-librarian/",
+   "blurb": "Take a book out of the box and set it under the camera. Shoot the front; no ISBN, so turn it over and shoot the back. Look it up at a terminal, or work the ISBN out from an old spine number while the others run. Shelve it: series in their numbered slots, gaps where volumes are missing. 72 books, then the next house. The books are made up. In VHS Bootlegger's wireframe look. First playable.",
+   "tags": [
+    "first-person",
+    "real time",
+    "boring",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/stacked-librarian.png"
+  },
+  {
    "title": "Dance Princess Gwendolyn",
    "year": 2022,
    "itch": "https://thegrumpygamedev.itch.io/dance-princess-gwendolyn",
