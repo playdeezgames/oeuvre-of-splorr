@@ -1973,6 +1973,86 @@
     "1979"
    ],
    "img": "img/softside-engineer.png"
+  },
+  {
+   "title": "Westward 1847",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/westward-1847/index.html",
+   "blurb": "Spend $700 on oxen and supplies, then drive a wagon two thousand miles to Oregon City: hunt, stop at forts, ration food, and face riders, rivers, illness and mountain snow. Type the word and hit space, fast, to shoot. After Jon C. Sherman's 1979 type-in from SoftSide, with his own block-graphic pictures. A prototype.",
+   "tags": [
+    "simulation",
+    "survival",
+    "journey",
+    "hunting",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "october",
+    "1979"
+   ],
+   "img": "img/softside-westward-1847.png"
+  },
+  {
+   "title": "Six Ships",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/six-ships/index.html",
+   "blurb": "Place six warships on a ten by ten grid and trade shots with the TRS-80, which hunts around its hits just as the listing taught it. After John M. Delaney's 1979 \"Battleship\" type-in from SoftSide (a working name). A prototype.",
+   "tags": [
+    "strategy",
+    "board game",
+    "hidden information",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "october",
+    "1979"
+   ],
+   "img": "img/softside-six-ships.png"
+  },
+  {
+   "title": "Tug of War",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/tug-of-war/index.html",
+   "blurb": "Press the key shown on yer side to pull the rope; a wrong key gives the tug away. Against a computer puller at three speeds, or a friend at the same keyboard. After J. R. Duchek's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "arcade",
+    "reaction",
+    "real time",
+    "two player",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "october",
+    "1979"
+   ],
+   "img": "img/softside-tug-of-war.png"
+  },
+  {
+   "title": "Reaction",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/reaction/index.html",
+   "blurb": "Wait for GO!! and hit a key: yer time to the hundredth, yer best and yer average of five. Or race a friend, Z against /. After Chris Freund's 1979 type-in from SoftSide. A toy and a prototype.",
+   "tags": [
+    "toy",
+    "reaction",
+    "two player",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "october",
+    "1979"
+   ],
+   "img": "img/softside-reaction.png"
   }
  ]
 }
