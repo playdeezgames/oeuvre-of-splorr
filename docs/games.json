@@ -3,6 +3,23 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "TBD of SPLORR!!",
+   "year": 2022,
+   "itch": "https://thegrumpygamedev.itch.io/tbd-of-splorr",
+   "play": "https://playdeezgames.github.io/tbd-of-splorr/",
+   "blurb": "A maze told in words. Get a piece of paper and something to write with: there is no map. Mind yer satiety. A 2022 Honest Jam V entry in Visual Basic, ported to Odin for the browser in 2026.",
+   "tags": [
+    "maze",
+    "text",
+    "turn-based",
+    "retro",
+    "survival",
+    "jam",
+    "touch friendly"
+   ],
+   "img": "img/tbd-of-splorr.png"
+  },
+  {
    "title": "Snek",
    "year": 2020,
    "itch": "https://thegrumpygamedev.itch.io/snek",
