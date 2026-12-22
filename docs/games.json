@@ -3,6 +3,21 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Snek",
+   "year": 2020,
+   "itch": "https://thegrumpygamedev.itch.io/snek",
+   "play": "https://playdeezgames.github.io/snek/",
+   "blurb": "More or less the original Snake Byte. Clear every dot to score a point, and don't dawdle: when the timer in the corner runs out, you get two penalty dots. Made in Defold in 2020, ported to Odin for the browser in 2026.",
+   "tags": [
+    "arcade",
+    "real time",
+    "retro",
+    "touch friendly",
+    "gamepad"
+   ],
+   "img": "img/snek.png"
+  },
+  {
    "title": "Stacked Librarian of SPLORR!!",
    "year": 2026,
    "itch": null,
