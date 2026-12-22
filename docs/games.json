@@ -2085,6 +2085,64 @@
     "1979"
    ],
    "img": "img/softside-reaction.png"
+  },
+  {
+   "title": "Everest",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/everest/index.html",
+   "blurb": "Buy food and oxygen in Katmandu, hire Sherpas, and move it all up six camps, through storms and avalanches, to put two climbers on the summit before the monsoon. After Byron A. Myhre's 1979 type-in from SoftSide, with his own block-graphic mountain. A prototype.",
+   "tags": [
+    "simulation",
+    "strategy",
+    "survival",
+    "management",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "november",
+    "1979"
+   ],
+   "img": "img/softside-everest.png"
+  },
+  {
+   "title": "Isolate",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/isolate/index.html",
+   "blurb": "Move a square, then destroy a square, until yer opponent has nowhere left to go. Against the TRS-80 at three levels, a sharper computer, or a friend. After James Garon's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "strategy",
+    "board game",
+    "two player",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "november",
+    "1979"
+   ],
+   "img": "img/softside-isolate.png"
+  },
+  {
+   "title": "Picture Puzzles",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/picture-puzzles/index.html",
+   "blurb": "Switch sixteen scrambled strips until the picture is whole: a letter from camp, a milk truck, a near-impossible abstract, and a tangle that is new every time. After Arnold Gross's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "puzzle",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "november",
+    "1979"
+   ],
+   "img": "img/softside-picture-puzzles.png"
   }
  ]
 }
