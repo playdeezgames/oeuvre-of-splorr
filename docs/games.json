@@ -3,6 +3,22 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Canvasser of SPLORR!!",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/canvasser-of-splorr/",
+   "blurb": "You have paper flyers. Hand out 100,000 of them. Some people take one, some don't, and some pretend not to see you. Some of the ones who read it join in. Get more from the cartons. In VHS Bootlegger's wireframe look. First playable.",
+   "tags": [
+    "first-person",
+    "incremental",
+    "real time",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/canvasser-of-splorr.png"
+  },
+  {
    "title": "TBD of SPLORR!!",
    "year": 2022,
    "itch": "https://thegrumpygamedev.itch.io/tbd-of-splorr",
