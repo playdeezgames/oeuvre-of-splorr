@@ -19,6 +19,23 @@
    "img": "img/canvasser-of-splorr.png"
   },
   {
+   "title": "Sokoban (but you move the warehouse, not the guy)",
+   "year": 2022,
+   "itch": "https://thegrumpygamedev.itch.io/tggd-sdldiscordjam1",
+   "play": "https://playdeezgames.github.io/move-the-warehouse/",
+   "blurb": "One level of Sokoban, but the guy stays put: move and rotate the whole warehouse around him, by numeric menu. Made in C++ with SDL for a 2022 jam, ported to Odin for the browser in 2026.",
+   "tags": [
+    "puzzle",
+    "text",
+    "turn-based",
+    "retro",
+    "menu",
+    "jam",
+    "touch friendly"
+   ],
+   "img": "img/move-the-warehouse.png"
+  },
+  {
    "title": "TBD of SPLORR!!",
    "year": 2022,
    "itch": "https://thegrumpygamedev.itch.io/tbd-of-splorr",
