@@ -19,6 +19,21 @@
    "img": "img/canvasser-of-splorr.png"
   },
   {
+   "title": "The Maze Master",
+   "year": 2023,
+   "itch": "https://thegrumpygamedev.itch.io/the-maze-master",
+   "play": "https://playdeezgames.github.io/TheMazeMaster/",
+   "blurb": "Find the MacGuffin in a maze of rats, locked doors and red herrings, give it to the dude, eat Swedish meatballs. Music by Graham Weldon. Made in Visual Basic for a 2023 jam, ported to Odin for the browser in 2026.",
+   "tags": [
+    "dungeon crawler",
+    "maze",
+    "text mode",
+    "jam",
+    "touch friendly"
+   ],
+   "img": "img/the-maze-master.png"
+  },
+  {
    "title": "The Lost Kingdom's Destiny II",
    "year": 2023,
    "itch": "https://thegrumpygamedev.itch.io/the-lost-kingdoms-destiny-ii",
