@@ -2191,6 +2191,101 @@
     "1979"
    ],
    "img": "img/softside-picture-puzzles.png"
+  },
+  {
+   "title": "Oil Baron",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/oil-baron/index.html",
+   "blurb": "Run an oil company: buy crude, refine it, sell it, and put the money into stations, wells, research, lobbyists and stocks until the board declares you an Oil Baron. Mind the smog, or the E.P.A. will fine you. One to four players, or computer rivals. After Paul Knechtel's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "simulation",
+    "strategy",
+    "management",
+    "two player",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "december",
+    "1979"
+   ],
+   "img": "img/softside-oil-baron.png"
+  },
+  {
+   "title": "Slalom",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/slalom/index.html",
+   "blurb": "Ski three courses against the clock. Point downhill for speed, turn to lose it, and go through every gate without hitting a pole or a tree. After Denslo Hamlin's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "sports",
+    "racing",
+    "arcade",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "december",
+    "1979"
+   ],
+   "img": "img/softside-slalom.png"
+  },
+  {
+   "title": "Drag Race",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/drag-race/index.html",
+   "blurb": "Hold the gas, let go to shift, and get all you can out of four gears before the engine blows. Alone, or with a driver in the other lane. After Chris Freund's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "racing",
+    "arcade",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "december",
+    "1979"
+   ],
+   "img": "img/softside-drag-race.png"
+  },
+  {
+   "title": "Towers of Hanoi",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/towers-of-hanoi/index.html",
+   "blurb": "Move the disks from the left needle to the right, never a larger one on a smaller one, in the fewest moves there are. One to seven disks, and it will show you how. After Chet Kaczneski's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "puzzle",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "december",
+    "1979"
+   ],
+   "img": "img/softside-towers-of-hanoi.png"
+  },
+  {
+   "title": "Show and Tell",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/show-and-tell/index.html",
+   "blurb": "Nine answers flash up and vanish. Remember where each one was, against a friend or three kinds of computer memory. Five sets of questions, from Christmas to pirates. After Randy Hawkins and Freida Day's 1979 type-in from SoftSide. A prototype.",
+   "tags": [
+    "memory",
+    "quiz",
+    "two player",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "december",
+    "1979"
+   ],
+   "img": "img/softside-show-and-tell.png"
   }
  ]
 }
