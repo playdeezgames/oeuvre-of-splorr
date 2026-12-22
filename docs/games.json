@@ -19,6 +19,19 @@
    "img": "img/canvasser-of-splorr.png"
   },
   {
+   "title": "ROTRBIF# of SPLORR!!",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/rotrbif-of-splorr",
+   "play": "https://playdeezgames.github.io/rotrbif-of-splorr/",
+   "blurb": "A piece of interactive fiction. It is a metaphor. You type in commands, and it carries them out, if you type them correctly. Error messages are completely unhelpful. Made in Visual Basic for RETURN OF THE REALLY BAD IF, ported to Odin for the browser in 2026.",
+   "tags": [
+    "text adventure",
+    "parser",
+    "jam"
+   ],
+   "img": "img/rotrbif-of-splorr.png"
+  },
+  {
    "title": "The Maze Master",
    "year": 2023,
    "itch": "https://thegrumpygamedev.itch.io/the-maze-master",
