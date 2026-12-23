@@ -3,6 +3,21 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "VCS Emulator",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/vcs-emulator/",
+   "blurb": "A toy, not a metaphor: an Atari 2600 emulator in the browser. Open your own cartridge file, which never leaves the page. Joysticks, a paddle on the mouse, and all the console's switches. Comes with a small demo cartridge and no commercial games. Not made or endorsed by Atari.",
+   "tags": [
+    "toy",
+    "retro",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/vcs-emulator.png"
+  },
+  {
    "title": "Canvasser of SPLORR!!",
    "year": 2026,
    "itch": null,
