@@ -3,6 +3,22 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Load the Truck for the VCS",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/load-the-truck-vcs/",
+   "blurb": "Load the Truck again, this time as an Atari 2600 cartridge: the same warehouse in first person, drawn in 40 by 40 chunky blocks. Carry all 24 boxes into the truck, close the doors, and see your time. Runs in the VCS Emulator with the cartridge already in. Not made or endorsed by Atari.",
+   "tags": [
+    "first-person",
+    "puzzle",
+    "retro",
+    "touch friendly",
+    "gamepad"
+   ],
+   "img": "img/load-the-truck-vcs.png"
+  },
+
+  {
    "title": "VCS Emulator",
    "year": 2026,
    "itch": null,
