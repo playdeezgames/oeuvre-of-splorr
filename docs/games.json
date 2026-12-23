@@ -2314,6 +2314,104 @@
     "1979"
    ],
    "img": "img/softside-show-and-tell.png"
+  },
+  {
+   "title": "Reflection",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/reflection/index.html",
+   "blurb": "Three to five balls are hidden in a box. Send rays of light in at the sides, see where they come out, and work out where the balls are for the lowest score. Eight lessons, or let a friend hide them. After Ted Lindstrom's 1980 type-in from SoftSide, with the rules of Eric Solomon's board game Black Box. A prototype.",
+   "tags": [
+    "puzzle",
+    "hidden information",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "january",
+    "1980"
+   ],
+   "img": "img/softside-reflection.png"
+  },
+  {
+   "title": "Moving Maze",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/moving-maze/index.html",
+   "blurb": "Steer a dot down through three sections of a maze whose rows never stop sliding. Touch a wall, or let one touch you, and you start that section again. Three levels, against the clock. After Paul Klinger's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "maze",
+    "arcade",
+    "real time",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "january",
+    "1980"
+   ],
+   "img": "img/softside-moving-maze.png"
+  },
+  {
+   "title": "Bomber",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/bomber/index.html",
+   "blurb": "Clear a canyon of its debris from a passing plane, one bomb a run. The bomb bores down until it runs out of push, and whatever was on top falls in. Three misses and it is over. Four canyons. After Chris Freund's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "arcade",
+    "reaction",
+    "real time",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "january",
+    "1980"
+   ],
+   "img": "img/softside-bomber.png"
+  },
+  {
+   "title": "Duck Hunter",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/duck-hunter/index.html",
+   "blurb": "Five guns, ten heights, twenty-five shots and one trigger: fire as the duck crosses your line. Three hunting grounds, the last of which makes you lead the bird. One or two players. After Dan Lubarsky's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "arcade",
+    "hunting",
+    "reaction",
+    "two player",
+    "real time",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "january",
+    "1980"
+   ],
+   "img": "img/softside-duck-hunter.png"
+  },
+  {
+   "title": "Dante's Inferno",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/dantes-inferno/index.html",
+   "blurb": "You sold your soul, and now you want it back. Go in by the gates of hell, find your contract somewhere in forty-five rooms, and get out with it before they catch you. After Gerard Bernor's 1980 type-in from SoftSide, with new descriptions. A prototype.",
+   "tags": [
+    "text adventure",
+    "maze",
+    "text",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "january",
+    "1980"
+   ],
+   "img": "img/softside-dantes-inferno.png"
   }
  ]
 }
