@@ -206,6 +206,19 @@
    "img": "img/starve.png"
   },
   {
+   "title": "Slide Puzzle",
+   "year": 2017,
+   "itch": "https://thegrumpygamedev.itch.io/slide-puzzle",
+   "play": "https://playdeezgames.github.io/slide-puzzle/",
+   "blurb": "A pretty standard 15-puzzle, of a barbarian who does not look pleased about being cut into sixteen pieces. Watch the pieces scatter, then slide them back until he is whole again. Made in LÖVE in 2017, ported to Odin for the browser in 2026.",
+   "tags": [
+    "puzzle",
+    "sliding puzzle",
+    "touch friendly"
+   ],
+   "img": "img/slide-puzzle.png"
+  },
+  {
    "title": "Poips!",
    "year": 2020,
    "itch": "https://thegrumpygamedev.itch.io/poips",
@@ -301,7 +314,7 @@
   {
    "title": "Shirley Among the Stars",
    "year": 2026,
-   "itch": null,
+   "itch": "https://thegrumpygamedev.itch.io/shirley-among-the-stars",
    "play": "https://playdeezgames.github.io/shirley-among-the-stars/",
    "blurb": "An alien exchange officer on a 1970s space hauler only knows one word for humans: Shirley. The crew work only for someone who uses their real name, and the only way to learn one is to call them Shirley and be corrected, which goes in the complaint log. Get the jobs done, report to Sugar Pimp Dorsey by its full name, and survive the purge. First playable.",
    "tags": [
@@ -360,7 +373,7 @@
   {
    "title": "Oh No, Thello!",
    "year": 2026,
-   "itch": null,
+   "itch": "https://thegrumpygamedev.itch.io/oh-no-thello",
    "play": "https://playdeezgames.github.io/oh-no-thello/",
    "blurb": "Reversi meets Minesweeper.",
    "tags": [
@@ -701,7 +714,7 @@
   {
    "title": "Nursing Home Cat of SPLORR!!",
    "year": 2026,
-   "itch": null,
+   "itch": "https://thegrumpygamedev.itch.io/nursing-home-cat-of-splorr",
    "play": "https://playdeezgames.github.io/cat-titties-farts/",
    "blurb": "You are the therapy cat at a care home. Everyone wants a visit, nobody wants the same kind of visit, and you cannot see them all.",
    "tags": [
@@ -780,7 +793,7 @@
   {
    "title": "Skirmishers of SPLORR!!",
    "year": 2026,
-   "itch": null,
+   "itch": "https://thegrumpygamedev.itch.io/skirmishers-of-splorr",
    "play": "https://playdeezgames.github.io/skirmishers-of-splorr/",
    "blurb": "A hex-and-counter wargame of kobold bands under fog of war: slingers, archers, armoured heavies, pikes that strike first, a champion and a Wololo who blesses and curses. Forest, hills and roads shape every fight, and custom battles let you pick the ground and buy your army.",
    "tags": [
@@ -794,7 +807,7 @@
   {
    "title": "Krimmis",
    "year": 2026,
-   "itch": null,
+   "itch": "https://thegrumpygamedev.itch.io/krimmis",
    "play": "https://playdeezgames.github.io/krimmis-game-of-splorr/",
    "blurb": "Your first day as Assistant to the Regional Manager of Joy, and your name is on the List. Twenty-four days to Krimmis Eve to inform your way off it.",
    "tags": [
@@ -808,7 +821,7 @@
   {
    "title": "Gods of SPLORR!!",
    "year": 2026,
-   "itch": null,
+   "itch": "https://thegrumpygamedev.itch.io/gods-of-splorr",
    "play": "https://playdeezgames.github.io/gods-of-splorr/",
    "blurb": "A god game. A small tribe forages, crafts, hunts, keeps a fire and tries to last the winter. You have faith and five miracles, and can help or smite.",
    "tags": [
@@ -888,7 +901,7 @@
   {
    "title": "Ichthyophiles of SPLORR!!",
    "year": 2026,
-   "itch": null,
+   "itch": "https://thegrumpygamedev.itch.io/ichthyophiles-of-splorr",
    "play": "https://playdeezgames.github.io/ichthyophiles-of-splorr/",
    "blurb": "A virtual pet: keep one fish alive on the real clock. Feed it as often as you like, but five days of food in the tank kills it, and so do five days without. You never see how much food is in there, only how fat or skinny it looks. People are bad at taking care of things.",
    "tags": [
@@ -901,7 +914,7 @@
   {
    "title": "Blustery Bulwark of SPLORR!!",
    "year": 2026,
-   "itch": null,
+   "itch": "https://thegrumpygamedev.itch.io/blustery-bulwark-of-splorr",
    "play": "https://playdeezgames.github.io/blustery-bulwark-of-splorr/",
    "blurb": "A gale flattened yer farm, and His Lordship's herald says His Lordship did it. Climb his windy bulwark, floor by floor, and have a word. A tile-based roguelike in the spirit of Castle of the Winds. Early days: three generated floors to walk so far.",
    "tags": [
@@ -917,7 +930,7 @@
   {
    "title": "Cluster Conquerors of SPLORR!!",
    "year": 2026,
-   "itch": null,
+   "itch": "https://thegrumpygamedev.itch.io/cluster-conquerors-of-splorr",
    "play": "https://playdeezgames.github.io/cluster-conquerors-of-splorr/",
    "blurb": "Conquer the cluster. Everybody hates you, and the Homeowners' Association has been notified. A turn-based space strategy game in the spirit of the original Master of Orion. Early days: a generated cluster of stars to look at so far.",
    "tags": [
@@ -949,7 +962,7 @@
   {
    "title": "Counting Sheep of SPLORR!!",
    "year": 2026,
-   "itch": null,
+   "itch": "https://thegrumpygamedev.itch.io/counting-sheep-of-splorr",
    "play": "https://playdeezgames.github.io/dream-stage-of-splorr/",
    "blurb": "Count a million card sheep to fall asleep. Send them over the fence into a Connect Four fold, score the lines like cribbage with the moon as the cut, sink through the stages of sleep, buy sheepdogs. Made for Ultimate AI-Powered Game Jam #7.",
    "tags": [
@@ -1242,7 +1255,7 @@
   {
    "title": "Composters of SPLORR!!",
    "year": 2026,
-   "itch": null,
+   "itch": "https://thegrumpygamedev.itch.io/composters-of-splorr",
    "play": "https://playdeezgames.github.io/solarpunk-lucky-cat-of-splorr/",
    "blurb": "Run the compost bin at the end of a grey street. Steer the neighbours' scraps so greens rot against browns, turn the heap when it sulks, and spend the soil on solar roofs, vines and rooftop farms until Ash Street is green. Somewhere, a lucky cat. Made for Jamference: AI Game Jam Hack 4.",
    "tags": [
@@ -1259,7 +1272,7 @@
   {
    "title": "Pea Soup and Pancakes",
    "year": 2026,
-   "itch": null,
+   "itch": "https://thegrumpygamedev.itch.io/pea-soup-and-pancakes",
    "play": "https://playdeezgames.github.io/pea-soup-and-pancakes/",
    "blurb": "Chess crossed with Snake at Thursday lunch. You are a stack of pancakes whose head moves like the last pea-soup chess piece it ate; your trail blocks your own slides, and the soup bites back one piece a turn. Wrap your stack round the soup king and eat it to clear the bowl.",
    "tags": [
@@ -1275,7 +1288,7 @@
   {
    "title": "Blue Balls of SPLORR!!",
    "year": 2026,
-   "itch": null,
+   "itch": "https://thegrumpygamedev.itch.io/blue-balls-of-splorr",
    "play": "https://playdeezgames.github.io/blue-balls-of-splorr/",
    "blurb": "Keep them up. Don't let go. Tap the blue balls to bop them back into the air, away from where you hit them. Another one drops in every few seconds, and sooner each time. When one touches the floor, it's over. There is no win, only how long you lasted.",
    "tags": [
@@ -1290,7 +1303,7 @@
   {
    "title": "Space Peddlers of SPLORR!!",
    "year": 2026,
-   "itch": null,
+   "itch": "https://thegrumpygamedev.itch.io/space-peddlers-of-splorr",
    "play": "https://playdeezgames.github.io/space-peddlers-of-splorr/",
    "blurb": "A faithful port of Pieter Spronck's Space Trader 1.2.2, the classic Palm OS trading game, to the browser. Buy low, sell high, warp between systems, and deal with pirates, police and traders on the way. The original C, run through a translator, with Palm OS rebuilt underneath it. Placeholder art for now.",
    "tags": [
