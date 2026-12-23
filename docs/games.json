@@ -17,7 +17,6 @@
    ],
    "img": "img/load-the-truck-vcs.png"
   },
-
   {
    "title": "VCS Emulator",
    "year": 2026,
@@ -2594,6 +2593,83 @@
     "1980"
    ],
    "img": "img/softside-sonic-torpedoes.png"
+  },
+  {
+   "title": "Solitaire",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/solitaire/index.html",
+   "blurb": "The peg puzzle on a cross of thirty-three holes: jump pegs until one is left, in the middle, and make it the one you marked. Five smaller boards to learn on, undo, and hints that say whether the middle can still be reached. After James Garon's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "puzzle",
+    "logic",
+    "board game",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "april",
+    "1980"
+   ],
+   "img": "img/softside-solitaire.png"
+  },
+  {
+   "title": "ICBM",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/icbm/index.html",
+   "blurb": "A missile is on its way. Send yours to meet it by setting its compass bearing and its angle of climb, correcting as the radar scans. Ten to a watch, and three classes: the hard ones are headed for a town, not for you. After Rod Fitzgerald's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "simulation",
+    "strategy",
+    "real time",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "april",
+    "1980"
+   ],
+   "img": "img/softside-icbm.png"
+  },
+  {
+   "title": "Stud Poker",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/stud-poker/index.html",
+   "blurb": "Five-card stud for five seats, with people or the computer in any of them, for play money. One card down, four up, and a bet after each. The computer's players know only what you would in their seat. After David Bohlke's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "card game",
+    "poker",
+    "multiplayer",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "april",
+    "1980"
+   ],
+   "img": "img/softside-stud-poker.png"
+  },
+  {
+   "title": "Draw Poker",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/draw-poker/index.html",
+   "blurb": "Five-card draw against the computer, for play money. It counts the cards you change, minds what you bet, sometimes bluffs, and owns up when it works. After Lee Blumenthal and Joel Willard's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "card game",
+    "poker",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "april",
+    "1980"
+   ],
+   "img": "img/softside-draw-poker.png"
   }
  ]
 }
