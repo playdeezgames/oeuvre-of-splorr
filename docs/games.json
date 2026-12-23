@@ -2427,6 +2427,85 @@
     "1980"
    ],
    "img": "img/softside-dantes-inferno.png"
+  },
+  {
+   "title": "Deadstick",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/deadstick/index.html",
+   "blurb": "Bring the Space Shuttle down from the edge of space with no engine and one try. Fly on instruments, with or without advice from the ground, or let the chimp and the autopilot do it. Four skills, three starting points. After Al Ragsdale's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "simulation",
+    "flight",
+    "space",
+    "real time",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "february",
+    "1980"
+   ],
+   "img": "img/softside-deadstick.png"
+  },
+  {
+   "title": "Backgammon",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/backgammon/index.html",
+   "blurb": "Bring fifteen men home and off the board against three computer players, one of which judges a move the way the original did, or against a friend. Matches to one, three or five points, with undo. After Scott Adams's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "board game",
+    "dice",
+    "strategy",
+    "two player",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "february",
+    "1980"
+   ],
+   "img": "img/softside-backgammon.png"
+  },
+  {
+   "title": "Parachute",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/parachute/index.html",
+   "blurb": "Read the wind, jump from the plane and pull the ripcord in time to come down on the flag. Ten jumps to a meet and three classes: steady wind, gusts, and a canopy you can steer. After Norman McAllister's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "arcade",
+    "reaction",
+    "real time",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "february",
+    "1980"
+   ],
+   "img": "img/softside-parachute.png"
+  },
+  {
+   "title": "Play It Again, Sam",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/play-it-again-sam/index.html",
+   "blurb": "Four squares play a tune that grows by a note each time; play it back without a slip, up to thirty-two notes. Forwards, backwards, or a duel with a friend. After Alan J. Zett's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "memory",
+    "music",
+    "two player",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "february",
+    "1980"
+   ],
+   "img": "img/softside-play-it-again-sam.png"
   }
  ]
 }
