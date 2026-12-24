@@ -2670,6 +2670,46 @@
     "1980"
    ],
    "img": "img/softside-draw-poker.png"
+  },
+  {
+   "title": "Far Survey",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/far-survey/index.html",
+   "blurb": "Chart 192 regions of space, find the living worlds among them, deal with the raiders and be home by day 300. The region you are in, the chart and the state of your ship are in view together, and your survey is kept as you go. A short one too. After Lance Micklus's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "strategy",
+    "exploration",
+    "space",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "may",
+    "1980"
+   ],
+   "img": "img/softside-far-survey.png"
+  },
+  {
+   "title": "Picket Duty",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/picket-duty/index.html",
+   "blurb": "A duel in space, one raider at a time. Beams, engines, screens and repairs are all paid from one store of power, and running the reactor for more leaves you nearly bare. Three stations, from quiet to siege. After Barry L. Adams's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "strategy",
+    "tactics",
+    "space",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "may",
+    "1980"
+   ],
+   "img": "img/softside-picket-duty.png"
   }
  ]
 }
