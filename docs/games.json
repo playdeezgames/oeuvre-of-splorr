@@ -2741,6 +2741,45 @@
     "1980"
    ],
    "img": "img/softside-picket-duty.png"
+  },
+  {
+   "title": "Micro Millionaire",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/micro-millionaire/index.html",
+   "blurb": "Run a software house from January 1980. Pick the good programs out of what people send in, zap the bugs, set a price, buy the ads and pay the tax. Get to $100,000, or to a million. Your house is kept as you go. After George Blank's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "strategy",
+    "simulation",
+    "management",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "june",
+    "1980"
+   ],
+   "img": "img/softside-micro-millionaire.png"
+  },
+  {
+   "title": "Numbagels",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/numbagels/index.html",
+   "blurb": "Find a number of three, four or five different digits from how many are right and how many are in place. Or think of one yourself and let the computer find it. After Peter Krisch's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "puzzle",
+    "logic",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "june",
+    "1980"
+   ],
+   "img": "img/softside-numbagels.png"
   }
  ]
 }
