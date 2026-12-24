@@ -2,7 +2,7 @@
 @media (prefers-color-scheme:light){:root{--bg:#f6f3fa;--fg:#1d1926;--mute:#625a73;--card:#fff;--line:#d9d2e6;--acc:#a14a00}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
-header,main,footer{max-width:60rem;margin:0 auto;padding:1rem 16px}
+header,main,footer{max-width:80rem;margin:0 auto;padding:1rem 16px}
 h1{margin:1rem 0 .25rem;font-size:2rem}
 header p,footer{color:var(--mute)}
 a{color:var(--acc)}
@@ -17,8 +17,11 @@ a{color:var(--acc)}
 .controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:.6rem;color:var(--mute)}
 .controls input,.controls select,.controls button{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:4px 8px;font:inherit}
 .chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1rem}
+.chips:empty{display:none}
+.controls select{max-width:11rem}
+@media (max-width:40rem){.controls #q{flex:1 1 100%}}
 .chips button,.tags button{background:none;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:1px 10px;font:inherit;font-size:.8rem;cursor:pointer}
-.chips button[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.chips button{background:var(--acc);color:var(--bg);border-color:var(--acc)}
 .tags{display:flex;gap:4px;flex-wrap:wrap;margin-top:.5rem}
 .grid h2{display:flex;justify-content:space-between;gap:8px}
 .star{background:none;border:0;color:var(--acc);font-size:1.3rem;line-height:1;cursor:pointer;padding:0}
@@ -59,7 +62,7 @@ header{position:relative}
 [data-theme=classifieds] .btns a::after{content:"]"}
 [data-theme=classifieds] .btns .hide,[data-theme=classifieds] .controls button{border-radius:0;font:inherit}
 [data-theme=classifieds] .chips button,[data-theme=classifieds] .tags button{border:0;border-radius:0;padding:0 4px;color:#00c;text-decoration:underline;font-size:.85rem}
-[data-theme=classifieds] .chips button[aria-pressed=true]{background:#00c;color:#fff;text-decoration:none}
+[data-theme=classifieds] .chips button{background:#00c;color:#fff;text-decoration:none}
 [data-theme=classifieds] .controls{background:#eee;border:1px solid #ccc;padding:6px 8px;color:#000}
 [data-theme=classifieds] .controls input,[data-theme=classifieds] .controls select,[data-theme=classifieds] .theme-pick select{border-radius:0;border-color:#999;background:#fff;color:#000}
 [data-theme=classifieds] .star{color:#c90}
@@ -85,8 +88,8 @@ header{position:relative}
 [data-theme=pink] .controls input,[data-theme=pink] .controls select,[data-theme=pink] .controls button{background:#fff;border:3px solid #ff00cc;color:#4a0036;font-weight:700}
 [data-theme=pink] .theme-pick{color:#fff;text-shadow:2px 2px 0 #b00078}
 [data-theme=pink] .theme-pick select{background:#fff;border:3px solid #ff00ff;color:#4a0036;font-weight:700}
-[data-theme=pink] .chips button{background:#ffd6f2;color:#b00078;border:3px solid #ff00cc;font-weight:800}
-[data-theme=pink] .chips button[aria-pressed=true]{background:#ff00ff;color:#fff;border-color:#fff}
+[data-theme=pink] .chips{margin-top:1rem}
+[data-theme=pink] .chips button{background:#ff00ff;color:#fff;border:3px solid #fff;font-weight:800}
 [data-theme=pink] .tags button{color:#b00078;border:2px solid #ff7ad9;font-weight:700}
 [data-theme=pink] .star{color:#ff00cc}
 [data-theme=pink] .article-page main{background:#ffd6f2;border:4px solid #ff00b4;border-radius:18px;box-shadow:6px 6px 0 #a0006e}
