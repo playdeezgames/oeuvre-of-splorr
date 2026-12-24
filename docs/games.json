@@ -109,6 +109,21 @@
    "img": "img/move-the-warehouse.png"
   },
   {
+   "title": "Swarms of SPLORR!!",
+   "year": 2022,
+   "itch": "https://thegrumpygamedev.itch.io/swarms-of-splorr",
+   "play": "https://playdeezgames.github.io/swarms-of-splorr/",
+   "blurb": "Its like Vampire Survivor! But text based! Move, attack, take XP and rest. There are 1000 enemies. You won't last. Made in Visual Basic in 2022, ported to Odin for the browser in 2026.",
+   "tags": [
+    "survival",
+    "text",
+    "turn-based",
+    "retro",
+    "touch friendly"
+   ],
+   "img": "img/swarms-of-splorr.png"
+  },
+  {
    "title": "TBD of SPLORR!!",
    "year": 2022,
    "itch": "https://thegrumpygamedev.itch.io/tbd-of-splorr",
