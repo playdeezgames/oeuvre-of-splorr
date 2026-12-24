@@ -3,6 +3,22 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Grumpy Wumpus of SPLORR!!",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/grumpy-wumpus-of-splorr/",
+   "blurb": "Hunt the Wumpus, but yer the Wumpus, and ye would like to sleep. Hunters keep coming in with arrows. Smell how many are next door, listen for which way, and pounce on the right room. Get it wrong and everybody heard that. Three wounds and yer a rug. After Gregory Yob's 1973 original.",
+   "tags": [
+    "hidden information",
+    "strategy",
+    "turn-based",
+    "retro",
+    "touch friendly",
+    "work in progress"
+   ],
+   "img": "img/grumpy-wumpus-of-splorr.png"
+  },
+  {
    "title": "Load the Truck for the VCS",
    "year": 2026,
    "itch": null,
