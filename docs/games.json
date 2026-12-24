@@ -2796,6 +2796,44 @@
     "1980"
    ],
    "img": "img/softside-numbagels.png"
+  },
+  {
+   "title": "Lost Dutchman's Gold",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/lost-dutchmans-gold/index.html",
+   "blurb": "Find a dead man's mine in the mountains of Arizona, with his shovel, his lantern and his mule, and bring four treasures to the saloon. Say what to do in one or two words, typed or tapped, and take back any step. After Teri Li's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "adventure",
+    "text adventure",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "july",
+    "1980"
+   ],
+   "img": "img/softside-lost-dutchmans-gold.png"
+  },
+  {
+   "title": "Micro-80 Pinball",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/micro-80-pinball/index.html",
+   "blurb": "Four pinball tables, five balls: numbered targets, targets that move, rows to wear away, and a safari where you help a photographer get the picture before the elephant arrives. After Garth Jensen's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "arcade",
+    "pinball",
+    "real time",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "july",
+    "1980"
+   ],
+   "img": "img/softside-micro-80-pinball.png"
   }
  ]
 }
