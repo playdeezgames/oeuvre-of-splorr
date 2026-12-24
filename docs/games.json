@@ -109,6 +109,22 @@
    "img": "img/move-the-warehouse.png"
   },
   {
+   "title": "TOWD: Tomb of Woeful Doom",
+   "year": 2025,
+   "itch": "https://thegrumpygamedev.itch.io/towd",
+   "play": "https://playdeezgames.github.io/towd/",
+   "blurb": "A starvation simulator told in menus: move about a small world, collecting and crafting items, before hunger gets you. There is a viking, and he has lost his hairy ass. Made in Visual Basic in 2025, ported to Odin for the browser in 2026.",
+   "tags": [
+    "survival",
+    "crafting",
+    "text",
+    "menu",
+    "turn-based",
+    "touch friendly"
+   ],
+   "img": "img/towd.png"
+  },
+  {
    "title": "Swarms of SPLORR!!",
    "year": 2022,
    "itch": "https://thegrumpygamedev.itch.io/swarms-of-splorr",
