@@ -2993,6 +2993,63 @@
     "1980"
    ],
    "img": "img/softside-foosball.png"
+  },
+  {
+   "title": "Imhotep",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/imhotep/index.html",
+   "blurb": "Pharaoh Zoser wants a pyramid of 23 courses in twelve years. Every year, share out Egypt's people and grain between building, farming and eating, through floods, plagues, raids and rebellions. After Terry Clark's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "management",
+    "strategy",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "october",
+    "1980"
+   ],
+   "img": "img/softside-imhotep.png"
+  },
+  {
+   "title": "Escape",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/escape/index.html",
+   "blurb": "Watch a maze being made and see where the exit is, then find your way out from the inside. Ten sizes, with a compass and footprints if you want them, and a map that costs points. After Joel Mick's and Dennis Ward's 1980 type-ins from SoftSide. A prototype.",
+   "tags": [
+    "maze",
+    "first-person",
+    "puzzle",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "october",
+    "1980"
+   ],
+   "img": "img/softside-escape.png"
+  },
+  {
+   "title": "Moonlanding",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/moonlanding/index.html",
+   "blurb": "Bring the Eagle down softly on a landing spot as small as you dare, or fly without gravity through the mountains to the Earth-Port before the oxygen is gone. After Herb Sandy's and Phillip Case's 1980 type-ins from SoftSide. A prototype.",
+   "tags": [
+    "space",
+    "arcade",
+    "real time",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "october",
+    "1980"
+   ],
+   "img": "img/softside-moonlanding.png"
   }
  ]
 }
