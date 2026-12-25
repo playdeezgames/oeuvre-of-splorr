@@ -2850,6 +2850,45 @@
     "1980"
    ],
    "img": "img/softside-micro-80-pinball.png"
+  },
+  {
+   "title": "ProTour 80",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/protour-80/index.html",
+   "blurb": "Nine holes of golf, new every round, for one to four players. Pick a club, take your aim and swing with three presses, stay out of the sand, then putt over greens that are never level. After David Bohlke's 1980 type-ins from SoftSide. A prototype.",
+   "tags": [
+    "sports",
+    "golf",
+    "multiplayer",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "august",
+    "1980"
+   ],
+   "img": "img/softside-protour-80.png"
+  },
+  {
+   "title": "Sailplane Derby",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/sailplane-derby/index.html",
+   "blurb": "Race a glider round two turn points and home, with no engine: circle in the rising air under the clouds, watch the climb, and choose when to dash. One to three pilots fly the same day in turn. After David J.T. Nunn's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "simulation",
+    "flight",
+    "racing",
+    "real time",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "august",
+    "1980"
+   ],
+   "img": "img/softside-sailplane-derby.png"
   }
  ]
 }
