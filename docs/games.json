@@ -3,21 +3,6 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
-   "title": "Christmas Card of SPLORR!!",
-   "year": 2026,
-   "itch": null,
-   "play": "https://playdeezgames.github.io/christmas-card-of-splorr/",
-   "blurb": "A Christmas card for clankers and meatbags. There is a tree on the front and a BASIC listing inside. Type it in (or mash the keys, or let the card do it), run it, and it draws the tree. Sign it and send the link to somebody.",
-   "tags": [
-    "toy",
-    "christmas",
-    "retro",
-    "touch friendly",
-    "wholesome"
-   ],
-   "img": "img/christmas-card-of-splorr.png"
-  },
-  {
    "title": "Knight's Tour of SPLORR!!",
    "year": 2026,
    "itch": null,
