@@ -3,6 +3,37 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Christmas Card of SPLORR!!",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/christmas-card-of-splorr/",
+   "blurb": "A Christmas card for clankers and meatbags. There is a tree on the front and a BASIC listing inside. Type it in (or mash the keys, or let the card do it), run it, and it draws the tree. Sign it and send the link to somebody.",
+   "tags": [
+    "toy",
+    "christmas",
+    "retro",
+    "touch friendly",
+    "wholesome"
+   ],
+   "img": "img/christmas-card-of-splorr.png"
+  },
+  {
+   "title": "Knight's Tour of SPLORR!!",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/knights-tour-of-splorr/",
+   "blurb": "The knight has 64 places to be, and has to be in each of them once. Hop it round the whole chessboard without touching a square twice, and take moves back when ye've been stupid. There are 64 tours, one for each square to start from, and every one of them can be finished.",
+   "tags": [
+    "puzzle",
+    "logic",
+    "board game",
+    "turn-based",
+    "touch friendly",
+    "work in progress"
+   ],
+   "img": "img/knights-tour-of-splorr.png"
+  },
+  {
    "title": "Medieval Micromanager of SPLORR!!",
    "year": 2026,
    "itch": null,
