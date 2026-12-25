@@ -3,6 +3,22 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Medieval Micromanager of SPLORR!!",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/medieval-micromanager-of-splorr/",
+   "blurb": "Yer the steward of a village on 49 plots of land, and everybody in it has a name, a bed and a job, if ye gave them one. Clear the wild, grow the grain, saw the timber, train the militia. Raiders come every October, and there are more of them every year. See how long the village lasts.",
+   "tags": [
+    "simulation",
+    "management",
+    "strategy",
+    "turn-based",
+    "touch friendly",
+    "work in progress"
+   ],
+   "img": "img/medieval-micromanager-of-splorr.png"
+  },
+  {
    "title": "Grumpy Wumpus of SPLORR!!",
    "year": 2026,
    "itch": null,
