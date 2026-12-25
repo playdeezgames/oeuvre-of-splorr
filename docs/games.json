@@ -3,6 +3,22 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Poker Solitaire of SPLORR!!",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/poker-solitaire-of-splorr/",
+   "blurb": "Twenty-five cards, twelve poker hands, and nobody to bluff but yerself. Put each card on the grid as it comes, and it stays there. The rows, the columns and both diagonals all count, and the next card is never the one ye wanted.",
+   "tags": [
+    "card game",
+    "poker",
+    "puzzle",
+    "turn-based",
+    "touch friendly",
+    "work in progress"
+   ],
+   "img": "img/poker-solitaire-of-splorr.png"
+  },
+  {
    "title": "Christmas Card of SPLORR!!",
    "year": 2026,
    "itch": null,
