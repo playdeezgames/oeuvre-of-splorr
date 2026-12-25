@@ -2920,6 +2920,63 @@
     "1980"
    ],
    "img": "img/softside-sailplane-derby.png"
+  },
+  {
+   "title": "Super Barricade",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/super-barricade/index.html",
+   "blurb": "Two walls grow, square by square, and the first to run into something loses the round. Steer in eight directions, and slip through the gaps in a diagonal wall. Against the computer at three levels, or a friend. After Paul Johnson's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "arcade",
+    "real time",
+    "two player",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "september",
+    "1980"
+   ],
+   "img": "img/softside-super-barricade.png"
+  },
+  {
+   "title": "Dr. Livingston",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/dr-livingston/index.html",
+   "blurb": "A text adventure in one or two words, typed or tapped: read yourself to sleep, dream your way to Africa in your pyjamas, and bring home the lost doctor and everything else worth having. After Carl and Karen Russell and Ralph and Becky Fullerton's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "text adventure",
+    "exploration",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "september",
+    "1980"
+   ],
+   "img": "img/softside-dr-livingston.png"
+  },
+  {
+   "title": "Foosball",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/foosball/index.html",
+   "blurb": "Table football with three rods of men a side that all move together. Block the ball, slant it past the other side, and keep your own men out of its way. Against the computer at three levels, or a friend. After Douglas Johnson's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "sports",
+    "arcade",
+    "real time",
+    "two player",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "september",
+    "1980"
+   ],
+   "img": "img/softside-foosball.png"
   }
  ]
 }
