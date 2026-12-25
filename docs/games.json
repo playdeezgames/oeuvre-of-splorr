@@ -3,6 +3,22 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Honeycomb of SPLORR!!",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/honeycomb-of-splorr/",
+   "blurb": "Somebody's been moving the bees, and now half the lights are out. Ye can't switch a cell yerself; only bees do that. Move one, and the cells around where it was and where it lands all flip. Light the whole comb.",
+   "tags": [
+    "puzzle",
+    "hex",
+    "bees",
+    "turn-based",
+    "touch friendly",
+    "work in progress"
+   ],
+   "img": "img/honeycomb-of-splorr.png"
+  },
+  {
    "title": "Poker Solitaire of SPLORR!!",
    "year": 2026,
    "itch": null,
