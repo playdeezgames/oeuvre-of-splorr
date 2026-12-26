@@ -15,6 +15,21 @@
    "img": "img/qr-code-maker.png"
   },
   {
+   "title": "JetLag for the VCS",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/jetlag-vcs/",
+   "blurb": "JetLag again, this time as a 4K Atari 2600 cartridge. Steer between the blocks, grab coins, bank them before you crash, and drop a bomb when it gets tight. Three bombs a run. Runs in the VCS Emulator with the cartridge already in. Not made or endorsed by Atari.",
+   "tags": [
+    "endless runner",
+    "arcade",
+    "retro",
+    "touch friendly",
+    "gamepad"
+   ],
+   "img": "img/jetlag-vcs.png"
+  },
+  {
    "title": "Tank on a Grid",
    "year": 2026,
    "itch": null,
