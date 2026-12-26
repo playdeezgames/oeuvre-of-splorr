@@ -3066,6 +3066,63 @@
     "1980"
    ],
    "img": "img/softside-moonlanding.png"
+  },
+  {
+   "title": "Kriegspiel",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/kriegspiel/index.html",
+   "blurb": "A wargame on hexes: tanks, infantry and an engineer a side, with mountains and a river between them. March into the other capital, against the computer at three levels or a friend. After Ron Potkin's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "wargame",
+    "hexes",
+    "turn-based",
+    "two players",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "november",
+    "1980"
+   ],
+   "img": "img/softside-kriegspiel.png"
+  },
+  {
+   "title": "Mad Scientist",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/mad-scientist/index.html",
+   "blurb": "Find the mad scientist's daughter in his haunted house and get her out before it blows up. A text adventure in one or two words, typed or tapped, with undo. After Thomas Hamlin III's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "text adventure",
+    "spooky",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "november",
+    "1980"
+   ],
+   "img": "img/softside-mad-scientist.png"
+  },
+  {
+   "title": "Ring Road",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/ring-road/index.html",
+   "blurb": "Pick up two hundred mines on five rings of road, and change rings at the gaps to dodge the car coming the other way. After Mark Pelczarski's \"Collision\", a 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "driving",
+    "arcade",
+    "real time",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "november",
+    "1980"
+   ],
+   "img": "img/softside-ring-road.png"
   }
  ]
 }
