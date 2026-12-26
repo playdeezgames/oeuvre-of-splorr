@@ -3,6 +3,18 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "QR Code Maker",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/oeuvre-of-splorr/qr-code/",
+   "blurb": "A tool, not a metaphor: type some text, get a QR code, download it as a PNG. That's all it does. Yer text never leaves the page.",
+   "tags": [
+    "tool",
+    "touch friendly"
+   ],
+   "img": "img/qr-code-maker.png"
+  },
+  {
    "title": "Tank on a Grid",
    "year": 2026,
    "itch": null,

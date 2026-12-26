@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QR Code Maker</title>
+<meta name="description" content="Type some text, get a QR code, download it as a PNG.">
+<link rel="icon" href="../favicon.ico" sizes="16x16">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+<script src="../theme.js"></script>
+<style>
+.qr-page header,.qr-page main,.qr-page footer{max-width:32rem}
+#text{display:block;width:100%;margin:.25rem 0 1rem;padding:8px 10px;resize:vertical;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:6px;font:inherit}
+#code{display:block;width:100%;max-width:20rem;margin:0 auto;image-rendering:pixelated}
+#note{text-align:center;min-height:1.5em;margin:.5rem 0}
+#save{display:block;margin:0 auto;padding:8px 20px;background:var(--acc);color:var(--bg);border:0;border-radius:6px;font:inherit;cursor:pointer}
+#code[hidden],#save[hidden]{display:none}
+[data-theme=pink] .qr-page main{background:#ffd6f2;border:4px solid #ff00b4;border-radius:18px}
+</style>
+</head>
+<body class="qr-page">
+<header>
+<p><a href="../">&larr; Oeuvre of SPLORR!!</a></p>
+<h1>QR Code Maker</h1>
+</header>
+<main>
+<label for="text">Text or link</label>
+<textarea id="text" rows="3" autofocus></textarea>
+<canvas id="code" role="img" aria-label="QR code of the text above" hidden></canvas>
+<p id="note" role="status"></p>
+<button id="save" type="button" hidden>Download PNG</button>
+</main>
+<footer>
+<p>The code is made in this page. Yer text isn't sent anywhere.</p>
+<p><a href="../">Back to the oeuvre</a></p>
+<p>Built by an AI agent (Claude Code) at the author's direction.</p>
+</footer>
+<script src="qr.js"></script>
+<script>
+const $=id=>document.getElementById(id),QUIET=4; // the blank margin scanners need, in modules
+function draw(){
+  const text=$('text').value,m=text?QR.make(text):null;
+  $('code').hidden=$('save').hidden=!m;
+  $('note').textContent=!text?'Type something and the code appears here.':m?'':'Too long. A QR code holds at most 2,953 bytes.';
+  if(!m)return;
+  const n=m.length+QUIET*2,scale=Math.ceil(1000/n),cv=$('code'),g=cv.getContext('2d');
+  cv.width=cv.height=n*scale;
+  g.fillStyle='#fff';g.fillRect(0,0,cv.width,cv.height);g.fillStyle='#000';
+  m.forEach((row,r)=>row.forEach((on,c)=>{if(on)g.fillRect((c+QUIET)*scale,(r+QUIET)*scale,scale,scale)}));
+}
+$('text').oninput=draw;
+$('save').onclick=()=>$('code').toBlob(b=>{
+  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='qr-code.png';a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+});
+draw();
+</script>
+</body>
+</html>
