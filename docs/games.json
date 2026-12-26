@@ -30,6 +30,22 @@
    "img": "img/jetlag-vcs.png"
   },
   {
+   "title": "Pyramid Solitaire of SPLORR!!",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/pyramid-solitaire-of-splorr/",
+   "blurb": "Twenty-eight cards in a pyramid, and every one of them is in the way of another one. Take them off in pairs that make 13. Every deal can be won, so ye've got nobody to blame, but ye can take moves back.",
+   "tags": [
+    "card game",
+    "solitaire",
+    "puzzle",
+    "turn-based",
+    "touch friendly",
+    "work in progress"
+   ],
+   "img": "img/pyramid-solitaire-of-splorr.png"
+  },
+  {
    "title": "Tank on a Grid",
    "year": 2026,
    "itch": null,
