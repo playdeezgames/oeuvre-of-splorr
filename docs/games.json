@@ -3154,6 +3154,62 @@
     "1980"
    ],
    "img": "img/softside-ring-road.png"
+  },
+  {
+   "title": "Kidnapped!",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/kidnapped/index.html",
+   "blurb": "You wake up on the ninth floor of a strange building. Get out, floor by floor, each a small puzzle of its own. A text adventure in one or two words, typed or tapped, with undo. After Peter Kirsch's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "text adventure",
+    "puzzle",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "december",
+    "1980"
+   ],
+   "img": "img/softside-kidnapped.png"
+  },
+  {
+   "title": "Speedello",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/speedello/index.html",
+   "blurb": "Shut the other side's pieces in between yours to turn them over, against the computer at three levels or a friend, while your clock runs. After David Bohlke's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "board game",
+    "strategy",
+    "two players",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "december",
+    "1980"
+   ],
+   "img": "img/softside-speedello.png"
+  },
+  {
+   "title": "Connect-a-Dot",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/connect-a-dot/index.html",
+   "blurb": "Draw a line between two dots, close a box and draw again. The boxes are worth more toward the bottom right. Against the computer at three levels, or a friend. After Duane Barts's 1980 type-in from SoftSide. A prototype.",
+   "tags": [
+    "pencil and paper",
+    "strategy",
+    "two players",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "december",
+    "1980"
+   ],
+   "img": "img/softside-connect-a-dot.png"
   }
  ]
 }
