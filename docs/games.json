@@ -44,6 +44,23 @@
    "img": "img/queens-puzzle-of-splorr.png"
   },
   {
+   "title": "Drive the Truck for the VCS",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/drive-the-truck-vcs/",
+   "blurb": "Drive the Truck again, this time as an 8K Atari 2600 cartridge. 24 boxes, 400 miles, one empty road, in real time: a little over six hours, and it cannot be saved. Runs in the VCS Emulator with the cartridge already in. Not made or endorsed by Atari.",
+   "tags": [
+    "first-person",
+    "driving",
+    "real time",
+    "boring",
+    "retro",
+    "touch friendly",
+    "gamepad"
+   ],
+   "img": "img/drive-the-truck-vcs.png"
+  },
+  {
    "title": "Knight's Tour for the VCS",
    "year": 2026,
    "itch": null,
