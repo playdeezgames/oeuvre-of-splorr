@@ -3402,6 +3402,79 @@
     "1981"
    ],
    "img": "img/softside-angle-cannon.png"
+  },
+  {
+   "title": "Miner",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/miner/index.html",
+   "blurb": "Dig for gold on a California claim of 1859 and carry it to the bank until you have $7,000. Look out for cave-ins, rock, and springs that flood the way back to the elevator. After Phillip Case's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "strategy",
+    "mining",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "february",
+    "1981"
+   ],
+   "img": "img/softside-miner.png"
+  },
+  {
+   "title": "Mini Golf",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/mini-golf/index.html",
+   "blurb": "Nine holes with banked walls, for one to four players. Aim the putter, hit from 1 to 9, and bank the ball round the corners. Par is 24. After Mitch Voth's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "sports",
+    "golf",
+    "multiplayer",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "february",
+    "1981"
+   ],
+   "img": "img/softside-mini-golf.png"
+  },
+  {
+   "title": "Changing Hearts",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/changing-hearts/index.html",
+   "blurb": "Nine hearts, light and dark, that turn over in groups. Get from dark around light to light around dark, picking only light hearts. It can be done in eleven. After Stan Ockers's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "puzzle",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "february",
+    "1981"
+   ],
+   "img": "img/softside-changing-hearts.png"
+  },
+  {
+   "title": "Tanks-a-Lot",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/tanks-a-lot/index.html",
+   "blurb": "Two tanks hunt each other through a maze of brick, and ten hits win. Play one of three computer drivers, or a friend on the same keyboard or phone. After Mark Koenig's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "action",
+    "tanks",
+    "multiplayer",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "february",
+    "1981"
+   ],
+   "img": "img/softside-tanks-a-lot.png"
   }
  ]
 }
