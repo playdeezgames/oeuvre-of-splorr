@@ -15,6 +15,20 @@
    "img": "img/qr-code-maker.png"
   },
   {
+   "title": "Knight's Tour for the VCS",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/knights-tour-vcs/",
+   "blurb": "Knight's Tour again, this time as a 4K Atari 2600 cartridge. Take the knight to every square on the board, and never the same one twice. 64 tours, one for each square to start from. Runs in the VCS Emulator with the cartridge already in. Not made or endorsed by Atari.",
+   "tags": [
+    "puzzle",
+    "retro",
+    "touch friendly",
+    "gamepad"
+   ],
+   "img": "img/knights-tour-vcs.png"
+  },
+  {
    "title": "JetLag for the VCS",
    "year": 2026,
    "itch": null,
