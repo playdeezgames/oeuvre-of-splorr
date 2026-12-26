@@ -3,6 +3,37 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Hexircuit",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/hexircuit/",
+   "blurb": "Poips!, but on hexes. Every six-sided tile holds a piece of pipe, turned the wrong way. Turn them until the whole board lights up from the source. That's two more ways to be wrong than there used to be.",
+   "tags": [
+    "puzzle",
+    "hex",
+    "pipes",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/hexircuit.png"
+  },
+  {
+   "title": "Fyvinaro",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/fyvinaro/",
+   "blurb": "Get five in a row on a honeycomb. Move a piece a turn, round the others and never over them. Every move that doesn't make a line brings down three more, and there are only 61 places to put them.",
+   "tags": [
+    "puzzle",
+    "hex",
+    "turn-based",
+    "touch friendly",
+    "work in progress"
+   ],
+   "img": "img/fyvinaro.png"
+  },
+  {
    "title": "Honeycomb of SPLORR!!",
    "year": 2026,
    "itch": null,
