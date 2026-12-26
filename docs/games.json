@@ -3,6 +3,21 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Tank on a Grid",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/tank-on-a-grid/",
+   "blurb": "Six enemy tanks are out there in the woods, and ye get three moves a turn to do something about it. Drive, turn, aim or fire. Mind yer fuel and count yer shells, because they're picking up the spares too.",
+   "tags": [
+    "strategy",
+    "turn-based",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/tank-on-a-grid.png"
+  },
+  {
    "title": "Hexircuit",
    "year": 2026,
    "itch": null,
