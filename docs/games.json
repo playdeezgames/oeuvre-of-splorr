@@ -3252,6 +3252,80 @@
     "1980"
    ],
    "img": "img/softside-connect-a-dot.png"
+  },
+  {
+   "title": "Convoy",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/convoy/index.html",
+   "blurb": "Take supply ships from Britain to Russia in 1941 and 1942, round the airfields and submarines of Norway. Load the ships, shoot at the bombers, hunt by radar and sonar, for one voyage or a career of eighteen. After William Morris and John Cope's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "strategy",
+    "war",
+    "ships",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "january",
+    "1981"
+   ],
+   "img": "img/softside-convoy.png"
+  },
+  {
+   "title": "Pressups",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/pressups/index.html",
+   "blurb": "You both push the same marker, and every block it stands on is gone for good. Your edges against theirs, with the computer at three levels or a friend. After Carl and Ellen Weaver's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "board game",
+    "strategy",
+    "two players",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "january",
+    "1981"
+   ],
+   "img": "img/softside-pressups.png"
+  },
+  {
+   "title": "Belcrest",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/belcrest/index.html",
+   "blurb": "A duel in space with a pirate ship. Turn, thrust and fire one torpedo at a time; nothing slows you down but thrust the other way, and most hits in ninety seconds wins. After William Edmunds's 1981 type-in \"Computer Space\" from SoftSide. A prototype.",
+   "tags": [
+    "action",
+    "space",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "january",
+    "1981"
+   ],
+   "img": "img/softside-belcrest.png"
+  },
+  {
+   "title": "Angle Cannon",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/angle-cannon/index.html",
+   "blurb": "The gun slides to and fro and always points up at the same slant. Bounce your shots off the ceiling into the targets on the far wall, with one button. After David Bohlke's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "action",
+    "one button",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "january",
+    "1981"
+   ],
+   "img": "img/softside-angle-cannon.png"
   }
  ]
 }
