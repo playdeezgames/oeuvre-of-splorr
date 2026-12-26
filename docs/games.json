@@ -15,6 +15,35 @@
    "img": "img/qr-code-maker.png"
   },
   {
+   "title": "Black Box Chess of SPLORR!!",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/black-box-chess-of-splorr/",
+   "blurb": "There are chess pieces on the board, and ye can't see them. Look at a square and it tells ye how many of them attack it. Look at a piece and ye've been taken. Work out who's where. No board needs a guess.",
+   "tags": [
+    "puzzle",
+    "deduction",
+    "chess",
+    "touch friendly",
+    "work in progress"
+   ],
+   "img": "img/black-box-chess-of-splorr.png"
+  },
+  {
+   "title": "Queen's Puzzle of SPLORR!!",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/queens-puzzle-of-splorr/",
+   "blurb": "Eight queens, one chessboard, and not one of them will be seen with another. Put them all down so that none can take any of the rest. There are 92 ways to do it, and it remembers the ones ye've found.",
+   "tags": [
+    "puzzle",
+    "chess",
+    "touch friendly",
+    "work in progress"
+   ],
+   "img": "img/queens-puzzle-of-splorr.png"
+  },
+  {
    "title": "Knight's Tour for the VCS",
    "year": 2026,
    "itch": null,
