@@ -3530,6 +3530,81 @@
     "1981"
    ],
    "img": "img/softside-tanks-a-lot.png"
+  },
+  {
+   "title": "Strategy Strike",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/strategy-strike/index.html",
+   "blurb": "Forty pieces a side, and you cannot see what the enemy's are. Somewhere at the back is a flag: find it and take it. Against three computer generals, or pass the screen to a friend. After David Steenson's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "strategy",
+    "board game",
+    "war",
+    "multiplayer",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "march",
+    "1981"
+   ],
+   "img": "img/softside-strategy-strike.png"
+  },
+  {
+   "title": "Number Battle",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/number-battle/index.html",
+   "blurb": "Step across a board of numbers and take the one you land on, first past the target. The computer looks one to five steps ahead, or play a friend. After David Bohlke's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "strategy",
+    "numbers",
+    "multiplayer",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "march",
+    "1981"
+   ],
+   "img": "img/softside-number-battle.png"
+  },
+  {
+   "title": "Score 4",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/score-4/index.html",
+   "blurb": "A ball bounces down through a grid of sixteen places. Stop it on the empty ones, with one button, and make lines of four. Nineteen shots, ten speeds. After Stephen Milliken's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "arcade",
+    "one button",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "march",
+    "1981"
+   ],
+   "img": "img/softside-score-4.png"
+  },
+  {
+   "title": "Volcano",
+   "year": 2026,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/volcano/index.html",
+   "blurb": "May 18, 1980, and you are camped on Mount St. Helens. Eight times you must choose what to do next, and each time one answer gets you farther. After Victor T. Albino's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "interactive fiction",
+    "story",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "march",
+    "1981"
+   ],
+   "img": "img/softside-volcano.png"
   }
  ]
 }
