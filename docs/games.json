@@ -99,6 +99,21 @@
    "img": "img/queens-puzzle-of-splorr.png"
   },
   {
+   "title": "The End of the World Was Nice for the VCS",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/end-of-the-world-vcs/",
+   "blurb": "The End of the World Was Nice again, this time as a 4K Atari 2600 cartridge. A meteor lands in exactly 20 seconds: hug someone, pet the dog, eat the cake, watch the sky, call mum. Runs in the VCS Emulator with the cartridge already in. Not made or endorsed by Atari.",
+   "tags": [
+    "wholesome",
+    "20 second jam",
+    "retro",
+    "touch friendly",
+    "gamepad"
+   ],
+   "img": "img/end-of-the-world-vcs.png"
+  },
+  {
    "title": "Drive the Truck for the VCS",
    "year": 2026,
    "itch": null,
