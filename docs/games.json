@@ -30,6 +30,20 @@
    "img": "img/black-box-chess-of-splorr.png"
   },
   {
+   "title": "Craps of SPLORR!!",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/craps-of-splorr/",
+   "blurb": "Two dice, a table, and a house that isn't worried. Bet on the pass line or against it, and the table shows ye what every total would do about it. The chips aren't worth anything, and ye can't buy any.",
+   "tags": [
+    "dice",
+    "turn-based",
+    "touch friendly",
+    "work in progress"
+   ],
+   "img": "img/craps-of-splorr.png"
+  },
+  {
    "title": "Queen's Puzzle for the VCS",
    "year": 2026,
    "itch": null,
