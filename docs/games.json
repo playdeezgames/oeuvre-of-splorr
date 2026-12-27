@@ -30,6 +30,47 @@
    "img": "img/black-box-chess-of-splorr.png"
   },
   {
+   "title": "Queen's Puzzle for the VCS",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/queens-puzzle-vcs/",
+   "blurb": "Queen's Puzzle again, this time as a 4K Atari 2600 cartridge. Eight queens, none able to take another, and 92 ways to do it. It forgets them all when the power goes off. Runs in the VCS Emulator with the cartridge already in. Not made or endorsed by Atari.",
+   "tags": [
+    "puzzle",
+    "chess",
+    "retro",
+    "touch friendly",
+    "gamepad"
+   ],
+   "img": "img/queens-puzzle-vcs.png"
+  },
+  {
+   "title": "Checkers vs Chess",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/checkers-vs-chess/",
+   "blurb": "One side has the chess pieces and the other has sixteen checkers. The checkers move twice a turn, and they still needed the help. A failed experiment, left where it fell. For two players, or one against the computer.",
+   "tags": [
+    "board game",
+    "chess",
+    "two player",
+    "turn-based",
+    "touch friendly"
+   ],
+   "img": "img/checkers-vs-chess.png"
+  },
+  {
+   "title": "Anvil of SPLORR!!",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/anvil-of-splorr/",
+   "blurb": "A box of tools, not a metaphor: editors for palettes, images, tilesets, worlds, glyphs and fonts, for making small metaphors with. It runs in the browser, and the source is there to take.",
+   "tags": [
+    "tool"
+   ],
+   "img": "img/anvil-of-splorr.png"
+  },
+  {
    "title": "Queen's Puzzle of SPLORR!!",
    "year": 2026,
    "itch": null,
