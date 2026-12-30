@@ -3,6 +3,22 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Blood Crawl of SPLORR!!",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/blood-crawl-of-splorr/",
+   "blurb": "The Master Tape is five floors down, and every floor is locked. Find the key, mind the rats, blobs, ghosts and golems, and don't die. A first-person crawl in VHS Bootlegger's wireframe look, with new floors every time. An experiment, written in a new programming language called Blood.",
+   "tags": [
+    "dungeon crawler",
+    "first-person",
+    "turn-based",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/blood-crawl-of-splorr.png"
+  },
+  {
    "title": "QR Code Maker",
    "year": 2026,
    "itch": null,
