@@ -3,6 +3,23 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Pick the Berries",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/pick-the-berries/",
+   "blurb": "Pick berries into cartons. 24 cartons to a box, boxes four high on the cart. When the cart is full, drive it five miles to market behind a horse, in real time. Stock the stall and hand over every carton. Drive home. Do it all again, with more bushes, a longer cart, a better horse and hired help. In Load the Truck's wireframe look. First playable.",
+   "tags": [
+    "first-person",
+    "real time",
+    "incremental",
+    "driving",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/pick-the-berries.png"
+  },
+  {
    "title": "Blood Crawl of SPLORR!!",
    "year": 2026,
    "itch": null,
