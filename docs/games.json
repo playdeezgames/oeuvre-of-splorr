@@ -3,6 +3,22 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Krostdi Island",
+   "year": 2014,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/KrostdiIsland/",
+   "blurb": "You find yourself on Krostdi Island with no objective. Wander, pick berries, eat three times a day, and find somewhere to sleep. Trade in the towns, run errands, and see how many days ye last. There is no map, and no way to win. Made in JavaScript in 2014, ported to Odin for the browser in 2026, with beds, errands and four ways to start.",
+   "tags": [
+    "survival",
+    "exploration",
+    "trading",
+    "turn-based",
+    "touch friendly",
+    "gamepad"
+   ],
+   "img": "img/krostdi-island.png"
+  },
+  {
    "title": "Pick the Berries",
    "year": 2026,
    "itch": null,
