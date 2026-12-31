@@ -3,6 +3,23 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Drive the Car the Wrong Way",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/drive-the-car-the-wrong-way/",
+   "blurb": "You are on the freeway. The brakes do not work. Everyone else is going the other way. Press the gas or coast, change lanes, and last as many miles as you can; one crash ends it. The traffic follows your own clock, so 5 p.m. is rush hour and 3 a.m. is nearly empty. All the signs face the other way. In Drive the Truck's wireframe look. First playable.",
+   "tags": [
+    "first-person",
+    "driving",
+    "real time",
+    "deadpan",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/drive-the-car-the-wrong-way.png"
+  },
+  {
    "title": "Krostdi Island",
    "year": 2014,
    "itch": null,
