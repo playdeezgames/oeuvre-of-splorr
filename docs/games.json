@@ -3,6 +3,22 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "SPLORR!!cade",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/splorrcade/",
+   "blurb": "An arcade in wireframe, with over a hundred stand-up machines, and every one of them plays another SPLORR!! Metaphor. One token a play. Out of tokens? The floor needs picking up, and the bin pays. One machine is out of commission. First playable.",
+   "tags": [
+    "first-person",
+    "anthology",
+    "arcade",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/splorrcade.png"
+  },
+  {
    "title": "Shelve the Tapes",
    "year": 2026,
    "itch": null,
