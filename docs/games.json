@@ -3,6 +3,22 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Shelve the Tapes",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/shelve-the-tapes/",
+   "blurb": "An empty video store. The tapes come in on a conveyor, sixteen to a box. Cut the box open, carry it to a rack, and put each tape in the next empty slot. Recycle the box. Get another. One truckload is 3,072 tapes, and the store has 3,072 slots. The other end of VHS Bootlegger, in Load the Truck's wireframe look. Your progress is saved. First playable.",
+   "tags": [
+    "first-person",
+    "real time",
+    "boring",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/shelve-the-tapes.png"
+  },
+  {
    "title": "Boxes out of Boxes",
    "year": 2026,
    "itch": null,
