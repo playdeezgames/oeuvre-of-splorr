@@ -3,6 +3,21 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Boxes out of Boxes",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/boxes-out-of-boxes/",
+   "blurb": "Cut the tape. Open the flaps. Take out the eight small boxes and put them on the conveyor. Press the empty carton flat and put it on the pile. When the pile is high enough, put it in the recycling bin. 24 cartons make a truckload, and the next truckload is the same. The other end of Boxes in Boxes, in the same wireframe look. First playable.",
+   "tags": [
+    "real time",
+    "boring",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/boxes-out-of-boxes.png"
+  },
+  {
    "title": "Unload the Truck",
    "year": 2026,
    "itch": null,
