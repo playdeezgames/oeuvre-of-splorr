@@ -3,6 +3,21 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Unload the Truck",
+   "year": 2026,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/unload-the-truck/",
+   "blurb": "The truck is at the dock, full. Open the doors, carry the boxes out one at a time and put each one on the conveyor, which takes it away through a hatch in the wall. When all 24 have gone, the next truck is the same. The other end of Load the Truck, in the same wireframe warehouse. First playable.",
+   "tags": [
+    "first-person",
+    "boring",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/unload-the-truck.png"
+  },
+  {
    "title": "Drive the Car the Wrong Way",
    "year": 2026,
    "itch": null,
