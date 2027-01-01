@@ -3764,6 +3764,83 @@
     "1981"
    ],
    "img": "img/softside-volcano.png"
+  },
+  {
+   "title": "Dominoes",
+   "year": 2027,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/dominoes/index.html",
+   "blurb": "Block, Draw and Bergen with a double-six set, against a computer at three levels. The whole chain stays on the table. After Peter Kirsch's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "board game",
+    "tiles",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "april",
+    "1981"
+   ],
+   "img": "img/softside-dominoes.png"
+  },
+  {
+   "title": "International Bridge Contractors",
+   "year": 2027,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/bridge-contractors/index.html",
+   "blurb": "Hire the crews, buy the materials and name your price. Ask too much and the client goes elsewhere. Rise from office manager to chairman of the board, against up to three other firms, any of them the computer. After Phillip Case's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "management",
+    "strategy",
+    "turn-based",
+    "multiplayer",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "april",
+    "1981"
+   ],
+   "img": "img/softside-bridge-contractors.png"
+  },
+  {
+   "title": "Assault IV",
+   "year": 2027,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/assault-iv/index.html",
+   "blurb": "Sixteen divisions, four corps and a front line across Germany in a 1993 that never was. Move the divisions where they are needed and push the line forward. Three levels. After Jerald Uptain's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "strategy",
+    "war",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "april",
+    "1981"
+   ],
+   "img": "img/softside-assault-iv.png"
+  },
+  {
+   "title": "Skunk",
+   "year": 2027,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/skunk/index.html",
+   "blurb": "Roll two dice as often as you dare. One skunk costs you the turn, two cost you everything. For two to four players, any of them the computer. After John Daoust's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "dice",
+    "turn-based",
+    "multiplayer",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "april",
+    "1981"
+   ],
+   "img": "img/softside-skunk.png"
   }
  ]
 }
