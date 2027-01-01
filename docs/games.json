@@ -3,6 +3,22 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Landy McLanderface",
+   "year": 2027,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/landy-mclanderface/",
+   "blurb": "A lunar lander, except ye're the landing pad. The pilots are nervous, the fuel is low, and every one of them is called Landy. Slide underneath, keep pace with the drift, and drop just before they touch. Three greasy spots and the pad is closed. First playable.",
+   "tags": [
+    "arcade",
+    "real time",
+    "space",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/landy-mclanderface.png"
+  },
+  {
    "title": "SPLORR!!cade",
    "year": 2026,
    "itch": null,
