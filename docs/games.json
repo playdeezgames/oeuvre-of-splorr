@@ -3,6 +3,23 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Softside Museum (of SPLORR!!)",
+   "year": 2027,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/softside-museum-of-splorr/",
+   "blurb": "A computer lab in wireframe, with over a hundred late-1970s computers, and every one of them plays a new take on a type-in program from SoftSide magazine. Oldest issue nearest the door. Pull up a chair, sit down, and play. Admission is free. First playable.",
+   "tags": [
+    "first-person",
+    "anthology",
+    "retro",
+    "touch friendly",
+    "gamepad",
+    "work in progress",
+    "softside"
+   ],
+   "img": "img/softside-museum.png"
+  },
+  {
    "title": "Landy McLanderface",
    "year": 2027,
    "itch": null,
