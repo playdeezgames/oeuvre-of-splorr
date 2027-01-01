@@ -3949,6 +3949,83 @@
     "1981"
    ],
    "img": "img/softside-bombardment.png"
+  },
+  {
+   "title": "Catacombs of the Phantoms",
+   "year": 2027,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/catacombs/index.html",
+   "blurb": "Sixty rooms on four levels, and most of them taken. Fight what lives there, mind the traps on the chests, and turn experience into strength at the fountains. Walk out with your gold, or beat the giants who guard the Golden Goddess of Power. After Tom Plassman's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "dungeon crawler",
+    "exploration",
+    "adventure",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "june",
+    "1981"
+   ],
+   "img": "img/softside-catacombs.png"
+  },
+  {
+   "title": "Bats",
+   "year": 2027,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/bats/index.html",
+   "blurb": "You wake in a field of electric fences, with bats. They fly straight at you, one step a turn, and cannot see the fences. Lead them into the wires and into each other, cave after cave, at leisure or against the clock. After John Baker, D.V.M.'s 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "puzzle",
+    "tactics",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "june",
+    "1981"
+   ],
+   "img": "img/softside-bats.png"
+  },
+  {
+   "title": "Math Decathlon",
+   "year": 2027,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/math-decathlon/index.html",
+   "blurb": "Ten events of arithmetic for one to four countries: missing numbers, magic squares, clocks with the wrong number of minutes, a battle over pennies, binary and more. Three levels, and a tune for the winner. After Jon Voskuil's 1981 type-in from SoftSide, printed in four parts. A prototype.",
+   "tags": [
+    "educational",
+    "math",
+    "multiplayer",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "june",
+    "1981"
+   ],
+   "img": "img/softside-math-decathlon.png"
+  },
+  {
+   "title": "Divide and Conquer",
+   "year": 2027,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/divide-and-conquer/index.html",
+   "blurb": "Nobody has swept behind the Moon, and the dust bunnies are coming up. Each one you hit comes apart into two smaller ones, and the smaller they are, the faster they all rise. After Phillip C. Soine's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "arcade",
+    "shooter",
+    "real time",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "june",
+    "1981"
+   ],
+   "img": "img/softside-divide-and-conquer.png"
   }
  ]
 }
