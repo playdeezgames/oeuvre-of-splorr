@@ -3841,6 +3841,82 @@
     "1981"
    ],
    "img": "img/softside-skunk.png"
+  },
+  {
+   "title": "Orienteering",
+   "year": 2027,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/orienteering/index.html",
+   "blurb": "Find the markers in the woods with a map and a compass. The map shows only where you think you are, and the faster you run, the more you stray. 999 maps and three kinds of race. After Michael A. O'Keefe's 1981 type-in from SoftSide, \"Orienteering at Jacque's Coulee\". A prototype.",
+   "tags": [
+    "strategy",
+    "exploration",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "may",
+    "1981"
+   ],
+   "img": "img/softside-orienteering.png"
+  },
+  {
+   "title": "Dairy Farming",
+   "year": 2027,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/dairy-farming/index.html",
+   "blurb": "Buy a farm, count the crowd and bid for cows at the auction, and fill the silos in summer, when hay is cheap. What is on the farm earns points every month. After Scott Tapley's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "management",
+    "strategy",
+    "simulation",
+    "turn-based",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "may",
+    "1981"
+   ],
+   "img": "img/softside-dairy-farming.png"
+  },
+  {
+   "title": "Invader from Ceres",
+   "year": 2027,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/invader-from-ceres/index.html",
+   "blurb": "The Cereals of a dwarf planet mean to do away with animal life, and you have milk. Any that swoop past you come back with friends. Chet-Os, the cereal from The Adventures of Chet Wakely, are worth double. After Michael Prescott's 1981 type-in from SoftSide, \"Galaxia\". A prototype.",
+   "tags": [
+    "arcade",
+    "shooter",
+    "real time",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "may",
+    "1981"
+   ],
+   "img": "img/softside-invader-from-ceres.png"
+  },
+  {
+   "title": "Bombardment",
+   "year": 2027,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/bombardment/index.html",
+   "blurb": "Missiles climb at four bases in orbit. Aim ahead of them, set off a blast in their way, and make fifteen shots last the round. Some of them split. After Alan Hartman's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "arcade",
+    "shooter",
+    "real time",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "may",
+    "1981"
+   ],
+   "img": "img/softside-bombardment.png"
   }
  ]
 }
