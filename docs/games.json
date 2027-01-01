@@ -4041,6 +4041,80 @@
     "1981"
    ],
    "img": "img/softside-divide-and-conquer.png"
+  },
+  {
+   "title": "Volleyball",
+   "year": 2027,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/volleyball/index.html",
+   "blurb": "Two against two on a beach, each player in a zone of their own. Be under the ball and it hits itself: where it meets you decides how far it goes. Play both reds against the computer, or share the keys with up to three others. After Jim Hilger's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "sports",
+    "arcade",
+    "real time",
+    "multiplayer",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "july",
+    "1981"
+   ],
+   "img": "img/softside-volleyball.png"
+  },
+  {
+   "title": "Word Wars",
+   "year": 2027,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/word-wars/index.html",
+   "blurb": "Thirteen letters, three minutes, and at most five words of any one length, so the short ones run out. Long words pay more each time you find another. Five rounds for one to six players, taking turns. After Rowland Archer's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "word game",
+    "multiplayer",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "july",
+    "1981"
+   ],
+   "img": "img/softside-word-wars.png"
+  },
+  {
+   "title": "Spacelander",
+   "year": 2027,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/spacelander/index.html",
+   "blurb": "One tank of fuel and five pads. Four of them pay, the best one at the bottom of a canyon, and the fifth fills the tank, a little less each time. Land gently, on the planet of 1981 or on one never seen before. After Jack and Bob Wiener's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "arcade",
+    "space",
+    "real time",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "july",
+    "1981"
+   ],
+   "img": "img/softside-spacelander.png"
+  },
+  {
+   "title": "Microdrafter",
+   "year": 2027,
+   "itch": "https://thegrumpygamedev.itch.io/softside-prototypes",
+   "play": "https://playdeezgames.github.io/prototypes-of-splorr/microdrafter/index.html",
+   "blurb": "A drawing board with a compass, a straightedge and a freehand pencil, and the lengths and angles to be exact with. Fill your shapes, keep four sheets, and save one as a picture. After Jon Voskuil's 1981 type-in from SoftSide. A prototype.",
+   "tags": [
+    "tool",
+    "touch friendly",
+    "retro",
+    "work in progress",
+    "softside",
+    "july",
+    "1981"
+   ],
+   "img": "img/softside-microdrafter.png"
   }
  ]
 }
