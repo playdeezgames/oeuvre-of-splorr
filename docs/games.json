@@ -3,6 +3,21 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "The Pit of SPLORR!!",
+   "year": 2027,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/the-pit-of-splorr/",
+   "blurb": "Ye are the pit. Things fall in, and they cannot turn. Slide yer rows, which wrap around, to make whatever is coming fit. Line up the gaps and a piece goes all the way down. Fill a row and it is gone. As frustrating as anything. First playable.",
+   "tags": [
+    "puzzle",
+    "real time",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/the-pit-of-splorr.png"
+  },
+  {
    "title": "Softside Museum (of SPLORR!!)",
    "year": 2027,
    "itch": null,
