@@ -3,6 +3,21 @@
  "github": "https://github.com/playdeezgames",
  "games": [
   {
+   "title": "Sentient Space Stones of SPLORR!!",
+   "year": 2027,
+   "itch": null,
+   "play": "https://playdeezgames.github.io/sentient-space-stones-of-splorr/",
+   "blurb": "Ye are the rocks. All of them. A nervous little ship shoots, and what it hits, splits. One push moves every last one of ye. Touch the ship, and a better one comes. First playable.",
+   "tags": [
+    "arcade",
+    "real time",
+    "touch friendly",
+    "gamepad",
+    "work in progress"
+   ],
+   "img": "img/sentient-space-stones-of-splorr.png"
+  },
+  {
    "title": "The Pit of SPLORR!!",
    "year": 2027,
    "itch": null,
