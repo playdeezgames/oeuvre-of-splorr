@@ -102,3 +102,7 @@ header{position:relative}
 [data-theme=classifieds] .blurb{margin:.15rem 0 0}
 [data-theme=classifieds] .tags,[data-theme=classifieds] .btns{margin-top:.2rem}
 [data-theme=classifieds] .pic.noimg{font-size:.7rem;padding:4px}
+
+/* Comics shelf (comics/): whole covers, which are taller than the game pictures. */
+.comics-page .pic{display:block;aspect-ratio:480/743}
+.comics-page .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),22rem))}
